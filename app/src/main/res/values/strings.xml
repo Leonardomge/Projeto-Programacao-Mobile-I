@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Sistema Solar</string>
+    <string name="solar_system_image">Ilustração do Sistema Solar com o Sol, os planetas, asteroides e um cometa</string>
+    <string name="solar_system_description">O Sistema Solar é formado pelo Sol e por todos os corpos celestes que giram ao seu redor, presos pela sua gravidade: oito planetas, planetas anões, centenas de luas, milhões de asteroides e bilhões de cometas. Ele surgiu há cerca de 4,6 bilhões de anos a partir de uma enorme nuvem de gás e poeira e fica no Braço de Órion da Via Láctea, a nossa galáxia. Toque em um corpo celeste abaixo para conhecê-lo melhor.</string>
+    <string name="back">Voltar</string>
+    <string name="celestial_body_image">Foto de %1$s</string>
+    <string name="description">Descrição</string>
+    <string name="facts">Dados</string>
+    <string name="temperature">Temperatura</string>
+    <string name="size">Tamanho</string>
+    <string name="distance_from_earth">Distância da Terra</string>
+    <string name="you_are_here">Você está aqui! A Terra é o nosso ponto de referência.</string>
+    <string name="dwarf_planets_of_the_solar_system">Planetas anões do Sistema Solar</string>
+    <string name="curiosities">Curiosidades</string>
+    <string name="curiosity_counter">Curiosidade %1$d de %2$d</string>
+    <string name="previous">Anterior</string>
+    <string name="next">Próxima</string>
+</resources>

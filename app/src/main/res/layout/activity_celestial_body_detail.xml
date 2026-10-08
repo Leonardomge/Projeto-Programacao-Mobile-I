@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/celestial_body_detail_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    tools:context=".CelestialBodyDetailActivity">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/celestial_body_detail_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:navigationContentDescription="@string/back"
+        app:navigationIcon="@drawable/chevron_backward_24px" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/celestial_body_detail_scroll_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="16dp">
+
+            <TextView
+                android:id="@+id/celestial_body_name_text_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginBottom="16dp"
+                android:gravity="center"
+                android:textSize="36sp"
+                android:textStyle="bold"
+                tools:text="Júpiter" />
+
+            <ImageView
+                android:id="@+id/celestial_body_image_view"
+                android:layout_width="match_parent"
+                android:layout_height="300dp"
+                android:layout_marginBottom="16dp"
+                android:background="@color/black"
+                android:scaleType="fitCenter"
+                tools:ignore="ContentDescription"
+                tools:src="@drawable/jupiter" />
+
+            <LinearLayout style="@style/CardSection">
+
+                <TextView
+                    style="@style/CardTitle"
+                    android:text="@string/description" />
+
+                <TextView
+                    android:id="@+id/celestial_body_description_text_view"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:lineSpacingMultiplier="1.2"
+                    android:textSize="16sp"
+                    tools:text="Júpiter é o quinto planeta a partir do Sol e o maior de todos." />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/facts_container"
+                style="@style/CardSection">
+
+                <TextView
+                    style="@style/CardTitle"
+                    android:text="@string/facts" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/dwarf_planets_container"
+                style="@style/CardSection"
+                android:visibility="gone"
+                tools:visibility="visible">
+
+                <TextView
+                    style="@style/CardTitle"
+                    android:text="@string/dwarf_planets_of_the_solar_system" />
+            </LinearLayout>
+
+            <androidx.fragment.app.FragmentContainerView
+                android:id="@+id/curiosities_fragment_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:layout="@layout/fragment_curiosities" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>
