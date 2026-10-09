@@ -10,18 +10,19 @@ São 12 telas no total: a principal e uma para cada um dos 11 corpos celestes. A
 
 ## Como rodar localmente
 
+O projeto não precisa de nenhum plugin extra no Android Studio. Na primeira abertura, o próprio Gradle baixa a versão certa do Gradle e todas as bibliotecas, então é preciso estar conectado à internet.
+
 Pré-requisitos:
 
-- Android Studio atualizado, com suporte ao Android Gradle Plugin 9.3.
+- Android Studio atualizado, com suporte ao Android Gradle Plugin 9.3 (o mesmo usado no projeto `AC322C_MediaTracker` da disciplina). O JDK que já vem com o Android Studio é suficiente.
 - Android SDK Platform 37 (`compileSdk` e `targetSdk` 37). Se faltar, o Android Studio oferece a instalação durante o Gradle Sync.
-- Emulador ou celular com Android 13 (API 33) ou superior (`minSdk` 33).
-- JDK 25 para o Gradle. O Android Studio já traz um JDK; pela linha de comando, o Gradle baixa o JDK sozinho (configurado em `gradle/gradle-daemon-jvm.properties`).
+- Emulador ou celular com Android 8.0 (API 26) ou superior (`minSdk` 26).
 
 Pelo Android Studio:
 
-1. Abra a pasta `ProjetoProgramacaoMobileI` em **File > Open**.
+1. Abra a pasta do projeto em **File > Open** (ou clone o repositório em **File > New > Project from Version Control**).
 2. Espere o **Gradle Sync** terminar (ele baixa as dependências).
-3. Escolha um emulador ou celular com Android 13+ e clique em **Run 'app'**.
+3. Escolha um emulador ou celular com Android 8.0+ e clique em **Run 'app'**.
 
 Pela linha de comando, com um emulador aberto ou um celular conectado com depuração USB (é preciso ter a variável `ANDROID_HOME` apontando para o Android SDK, ou o arquivo `local.properties`, que o Android Studio cria sozinho):
 
@@ -30,6 +31,17 @@ Pela linha de comando, com um emulador aberto ou um celular conectado com depura
 ```
 
 No Windows, use `gradlew.bat installDebug`. Depois, abra o app **Sistema Solar** no aparelho.
+
+### Problemas comuns
+
+| Mensagem ou sintoma | Solução |
+|---|---|
+| "This version of Android Studio cannot open this project" ou "incompatible version of the Android Gradle plugin" | Atualize o Android Studio em **Help > Check for Updates** (no macOS, **Android Studio > Check for Updates**). |
+| "Failed to find target with hash string 'android-37'" ou SDK 37 ausente | Instale o **Android 37** em **Tools > SDK Manager > SDK Platforms**, ou clique no link de instalação que aparece no erro do Sync. |
+| "SDK location not found" | Abra o projeto pelo Android Studio, que cria o `local.properties` sozinho. Pela linha de comando, defina a variável `ANDROID_HOME`. |
+| `INSTALL_FAILED_OLDER_SDK` ao instalar | O aparelho tem Android abaixo do 8.0. Use outro aparelho ou um emulador mais novo. |
+| Erro de JDK ou "Unsupported class file major version" | Em **Settings > Build, Execution, Deployment > Build Tools > Gradle**, escolha em **Gradle JDK** o JDK do Android Studio (JetBrains Runtime, versão 17 ou mais nova). |
+| Sync falha ao baixar dependências | Confira a conexão com a internet e use **File > Sync Project with Gradle Files**. |
 
 ## Bibliotecas externas utilizadas
 
