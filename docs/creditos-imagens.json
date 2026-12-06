@@ -1,0 +1,1510 @@
+[
+  {
+    "id": "47-tucanae",
+    "resource": "obj_47_tucanae",
+    "identifier": "heic1510a",
+    "credit": "NASA, ESA, and the Hubble Heritage (STScI/AURA)-ESA/Hubble Collaboration; Acknowledgment: J. Mack (STScI) and G. Piotto (University of Padova, Italy)",
+    "url": "https://cdn.esahubble.org/archives/images/screen/heic1510a.jpg",
+    "source": "https://esahubble.org/images/heic1510a/",
+    "title": "Hubble Takes Flight with the Toucan and the Cluster"
+  },
+  {
+    "id": "achernar",
+    "resource": "achernar",
+    "identifier": "File:Achernar DSS.png",
+    "credit": "Roberto Mura",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Achernar_DSS.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Achernar_DSS.png/1280px-Achernar_DSS.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "description": "Achernar in Eridanus. Image created using the Aladin Sky Atlas software from the Strasbourg Astronomical Data Center and DSS (Digitized Sky Survey) data. DSS is one of the programs of STScI (Space Telescope Science Institute) whose files are in the public domain ( http://archive.stsci.edu/data_use.html )",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo."
+  },
+  {
+    "id": "acrux",
+    "resource": "acrux",
+    "identifier": "eso1539c",
+    "credit": "ESO/Digitized Sky Survey 2. Acknowledgment: Davide De Martin",
+    "source": "https://www.eso.org/public/images/eso1539c/",
+    "url": "https://cdn.eso.org/images/screen/eso1539c.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo.",
+    "caption": "Acrux é a estrela muito brilhante neste campo, ao lado das nuvens do Saco de Carvão."
+  },
+  {
+    "id": "aglomerado-m4",
+    "resource": "aglomerado_m4",
+    "identifier": "potw1236a",
+    "credit": "ESA/Hubble & NASA",
+    "source": "https://esahubble.org/images/potw1236a/",
+    "url": "https://cdn.esahubble.org/archives/images/screen/potw1236a.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo."
+  },
+  {
+    "id": "aguia",
+    "resource": "mapa_aql",
+    "identifier": "aql",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/aql.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "aldebaran",
+    "resource": "aldebaran",
+    "identifier": "File:Aldebaran DSS.png",
+    "credit": "Roberto Mura",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aldebaran_DSS.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Aldebaran_DSS.png/1280px-Aldebaran_DSS.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "description": "Aldebaran in Taurus. Image created using the Aladin Sky Atlas software from the Strasbourg Astronomical Data Center and DSS (Digitized Sky Survey) data. DSS is one of the programs of STScI (Space Telescope Science Institute) whose files are in the public domain ( http://archive.stsci.edu/data_use.html )",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo."
+  },
+  {
+    "id": "alpha-centauri",
+    "resource": "alpha_centauri",
+    "identifier": "GSFC_20171208_Archive_e000214",
+    "credit": "ESA/NASA",
+    "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000214/GSFC_20171208_Archive_e000214~orig.jpg",
+    "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000214",
+    "title": "Hubble's Best Image of Alpha Centauri A and B"
+  },
+  {
+    "id": "altair",
+    "resource": "altair",
+    "identifier": "File:Altair - 15 Oct. 2006.jpg",
+    "credit": "Mike Durkin from Forest Hills, NY",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Altair_-_15_Oct._2006.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Altair_-_15_Oct._2006.jpg/1280px-Altair_-_15_Oct._2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "description": "One of my first prime focus DSLR images. Camera: Canon Rebel XT Telescope: Ultima 8 PEC Exposure: 10 seconds Software Used: MaxDSLR for aquisition and dark frame. Photoshop for processing. I was very impressed that I was able to get some stars as faint as 14th magnitude in a 10 second exposure. You can also see my stars streaked a bit since my polar alignment was off. This was only an intial test of the camera and the software, so I wasn't expecting too much, but I was still impressed. The image covers about 30 arc minutes across.",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo."
+  },
+  {
+    "id": "altar",
+    "resource": "mapa_ara",
+    "identifier": "ara",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/ara.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "andromeda",
+    "resource": "mapa_and",
+    "identifier": "and",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/and.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "antares",
+    "resource": "antares",
+    "identifier": "eso1726a",
+    "credit": "ESO/K. Ohnaka",
+    "source": "https://www.eso.org/public/images/eso1726a/",
+    "url": "https://cdn.eso.org/images/screen/eso1726a.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo.",
+    "caption": "Imagem da superfície de Antares reconstruída a partir de observações do interferômetro VLTI."
+  },
+  {
+    "id": "aquario",
+    "resource": "mapa_aqr",
+    "identifier": "aqr",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/aqr.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "arcturus",
+    "resource": "arcturus",
+    "identifier": "File:Arcturus DSS.png",
+    "credit": "Roberto Mura",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arcturus_DSS.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Arcturus_DSS.png/1280px-Arcturus_DSS.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "description": "Arcturus in Bootes. Image created using the Aladin Sky Atlas software from the Strasbourg Astronomical Data Center and DSS (Digitized Sky Survey) data. DSS is one of the programs of STScI (Space Telescope Science Institute) whose files are in the public domain ( http://archive.stsci.edu/data_use.html )",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo."
+  },
+  {
+    "id": "aries",
+    "resource": "mapa_ari",
+    "identifier": "ari",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/ari.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "ave-do-paraiso",
+    "resource": "mapa_aps",
+    "identifier": "aps",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/aps.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "baleia",
+    "resource": "mapa_cet",
+    "identifier": "cet",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/cet.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "betelgeuse",
+    "resource": "betelgeuse",
+    "identifier": "PIA16680",
+    "credit": "ESA/Herschel/PACS/L. Decin et al.",
+    "url": "https://images-assets.nasa.gov/image/PIA16680/PIA16680~orig.jpg",
+    "source": "https://images.nasa.gov/details/PIA16680",
+    "title": "Betelgeuse Enigmatic Environment"
+  },
+  {
+    "id": "boieiro",
+    "resource": "mapa_boo",
+    "identifier": "boo",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/boo.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "buril",
+    "resource": "mapa_cae",
+    "identifier": "cae",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/cae.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "bussola",
+    "resource": "mapa_pyx",
+    "identifier": "pyx",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/pyx.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "cabeleira-de-berenice",
+    "resource": "mapa_com",
+    "identifier": "com",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/com.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "caes-de-caca",
+    "resource": "mapa_cvn",
+    "identifier": "cvn",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/cvn.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "caixa-de-joias",
+    "resource": "caixa_de_joias",
+    "identifier": "eso0940a",
+    "credit": "ESO/Y. Beletsky",
+    "source": "https://www.eso.org/public/images/eso0940a/",
+    "url": "https://cdn.eso.org/images/screen/eso0940a.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo."
+  },
+  {
+    "id": "camaleao",
+    "resource": "mapa_cha",
+    "identifier": "cha",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/cha.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "cancer",
+    "resource": "mapa_cnc",
+    "identifier": "cnc",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/cnc.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "canopus",
+    "resource": "canopus",
+    "identifier": "File:Canopus.jpg",
+    "credit": "NASA",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Canopus.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Canopus.jpg/1280px-Canopus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "description": "Canopus taken from ISS.",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo."
+  },
+  {
+    "id": "cao-maior",
+    "resource": "mapa_cma",
+    "identifier": "cma",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/cma.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "cao-menor",
+    "resource": "mapa_cmi",
+    "identifier": "cmi",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/cmi.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "capella",
+    "resource": "capella",
+    "identifier": "File:Capella DSS.png",
+    "credit": "Roberto Mura",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Capella_DSS.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Capella_DSS.png/1280px-Capella_DSS.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "description": "Capella in Auriga. Image created using the Aladin Sky Atlas software from the Strasbourg Astronomical Data Center and DSS (Digitized Sky Survey) data. DSS is one of the programs of STScI (Space Telescope Science Institute) whose files are in the public domain ( http://archive.stsci.edu/data_use.html )",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo."
+  },
+  {
+    "id": "capricornio",
+    "resource": "mapa_cap",
+    "identifier": "cap",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/cap.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "carina-quilha",
+    "resource": "mapa_car",
+    "identifier": "car",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/car.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "cassiopeia",
+    "resource": "mapa_cas",
+    "identifier": "cas",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/cas.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "castor",
+    "resource": "castor",
+    "identifier": "File:Castor DSS.png",
+    "credit": "Roberto Mura",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Castor_DSS.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Castor_DSS.png/1280px-Castor_DSS.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "description": "Castor in Gemini. Image created using the Aladin Sky Atlas software from the Strasbourg Astronomical Data Center and DSS (Digitized Sky Survey) data. DSS is one of the programs of STScI (Space Telescope Science Institute) whose files are in the public domain ( http://archive.stsci.edu/data_use.html ).",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo."
+  },
+  {
+    "id": "cavalo-menor",
+    "resource": "mapa_equ",
+    "identifier": "equ",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/equ.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "cefeu",
+    "resource": "mapa_cep",
+    "identifier": "cep",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/cep.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "centauro",
+    "resource": "mapa_cen",
+    "identifier": "cen",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/cen.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "centaurus-a",
+    "resource": "centaurus_a",
+    "identifier": "PIA07912",
+    "credit": "NASA/JPL-Caltech/SSC",
+    "url": "https://images-assets.nasa.gov/image/PIA07912/PIA07912~orig.jpg",
+    "source": "https://images.nasa.gov/details/PIA07912",
+    "title": "NGC 5128 Centaurus-A"
+  },
+  {
+    "id": "cisne",
+    "resource": "mapa_cyg",
+    "identifier": "cyg",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/cyg.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "cocheiro",
+    "resource": "mapa_aur",
+    "identifier": "aur",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/aur.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "compasso",
+    "resource": "mapa_cir",
+    "identifier": "cir",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/cir.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "coroa-austral",
+    "resource": "mapa_cra",
+    "identifier": "cra",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/cra.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "coroa-boreal",
+    "resource": "mapa_crb",
+    "identifier": "crb",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/crb.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "corvo",
+    "resource": "mapa_crv",
+    "identifier": "crv",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/crv.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "cruzeiro-do-sul",
+    "resource": "mapa_cru",
+    "identifier": "cru",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/cru.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "cygnus-x-1",
+    "resource": "cygnus_x_1",
+    "identifier": "File:Cygnus X-1- Still a 'Star' After All Those Years (2009-cygx1 - cygx1).tiff",
+    "credit": "NASA/CXC/SAO",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Cygnus_X-1-_Still_a_%27Star%27_After_All_Those_Years_(2009-cygx1_-_cygx1).tiff",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Cygnus_X-1-_Still_a_%27Star%27_After_All_Those_Years_%282009-cygx1_-_cygx1%29.tiff/lossy-page1-1280px-Cygnus_X-1-_Still_a_%27Star%27_After_All_Those_Years_%282009-cygx1_-_cygx1%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "description": "Since its discovery 45 years ago, Cygnus X-1 has been one of the most intensively studied cosmic X-ray sources. About a decade after its discovery, Cygnus X-1 secured a place in the history of astronomy when a combination of X-ray and optical observations led to the conclusion that it was a black hole, the first such identification. The Cygnus X-1 system consists of a black hole with a mass about 10 times that of the Sun in a close orbit with a blue supergiant star with a mass of about 20 Suns. Gas flowing away from the supergiant in a fast stellar wind is focused by the black hole, and some of this gas forms a disk that spirals into the black hole. The gravitational energy release by this infalling gas powers the X-ray emission from Cygnus X-1. Although more than a thousand scientific articles have been published on Cygnus X-1, its status as a bright and nearby black hole continues to attract the interest of scientists seeking to understand the nature of black holes and how they affect their environment. Observations with Chandra and ESA's XMM-Newton are especially valuable for studying the property of the stellar wind that fuels Cygnus X-1, and determining its rate of spin. Recent analyses of spectra obtained from Chandra, the Rossi X-ray Timing Explorer, and the Swift, and Suzaku observatories showed that the Cygnus X-1 BH is rotating at or near its maximum spin rate. Fast Facts for : Credit NASA/CXC/SAO Release Date August 27, 2009 Scale Image is about 4.7 arcmin across Category Black Holes Coordinates (J2000) RA | Dec Constellation Cygnus Observation Date 01/30/2001 - 04/19/2003 Observation Time 16 hours Obs. ID 2742-2743, 3814 Instrument ACIS References M. Hanke et al. 2009 , Astrophys. J. 690, 330 J. Miller, 2007 Ann.Rev.Astron.Astrophys.45:441-479 Color Code Intensity Distance Estimate About 6070 light years",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo.",
+    "caption": "Observação em raios X do sistema Cygnus X-1 pelo Chandra, representada em cores."
+  },
+  {
+    "id": "deneb",
+    "resource": "deneb",
+    "identifier": "File:Deneb DSS.png",
+    "credit": "Roberto Mura",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Deneb_DSS.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Deneb_DSS.png/1280px-Deneb_DSS.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "description": "Deneb in Cygnus. Image created using the Aladin Sky Atlas software from the Strasbourg Astronomical Data Center and DSS (Digitized Sky Survey) data. DSS is one of the programs of STScI (Space Telescope Science Institute) whose files are in the public domain ( http://archive.stsci.edu/data_use.html )",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo."
+  },
+  {
+    "id": "dourado",
+    "resource": "mapa_dor",
+    "identifier": "dor",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/dor.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "dragao",
+    "resource": "mapa_dra",
+    "identifier": "dra",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/dra.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "eridano",
+    "resource": "mapa_eri",
+    "identifier": "eri",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/eri.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "escorpiao",
+    "resource": "mapa_sco",
+    "identifier": "sco",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/sco.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "escudo",
+    "resource": "mapa_sct",
+    "identifier": "sct",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/sct.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "escultor",
+    "resource": "mapa_scl",
+    "identifier": "scl",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/scl.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "esquadro",
+    "resource": "mapa_nor",
+    "identifier": "nor",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/nor.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "estrela-polar-polaris",
+    "resource": "estrela_polar_polaris",
+    "identifier": "File:Polaris (star).jpg",
+    "credit": "Heyzeuss",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Polaris_(star).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Polaris_%28star%29.jpg/1280px-Polaris_%28star%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "description": "Polaris and surrounding objects, as viewed from Earth. Stars are photographed in the visible spectrum, and their colors are apparent in this exposure: blue, white, yellow, and red.",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo."
+  },
+  {
+    "id": "eta-carinae",
+    "resource": "eta_carinae",
+    "identifier": "PIA20294",
+    "credit": "NASA, ESA and the Hubble SM4 ERO Team",
+    "url": "https://images-assets.nasa.gov/image/PIA20294/PIA20294~orig.jpg",
+    "source": "https://images.nasa.gov/details/PIA20294",
+    "title": "WFPC2 Image of the Variable Star Eta Carinae"
+  },
+  {
+    "id": "fenix",
+    "resource": "mapa_phe",
+    "identifier": "phe",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/phe.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "flecha",
+    "resource": "mapa_sge",
+    "identifier": "sge",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/sge.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "fomalhaut",
+    "resource": "fomalhaut",
+    "identifier": "heic0821a (recorte do disco)",
+    "credit": "NASA, ESA and P. Kalas (University of California, Berkeley, USA)",
+    "url": "https://cdn.esahubble.org/archives/images/screen/heic0821a.jpg",
+    "source": "https://esahubble.org/images/heic0821a/",
+    "title": "Circumstellar Disk Around Fomalhaut"
+  },
+  {
+    "id": "fornalha",
+    "resource": "mapa_for",
+    "identifier": "for",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/for.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "gaia-bh1",
+    "resource": "gaia_bh1",
+    "identifier": "File:Gaia BH1 PanSTARRS.jpg",
+    "credit": "PanSTARRS & Melina Thévenot",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gaia_BH1_PanSTARRS.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Gaia_BH1_PanSTARRS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "description": "Gaia BH1 (UCAC4 448-068998) with PanSTARRS Filters: g, r, i Image Credit: PanSTARRS FITS-files from: PanSTARRS cutout service I created this image with SAO Image DS9 and Photoshop Elements",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo.",
+    "caption": "Imagem do sistema Gaia BH1: a companheira estelar é visível; o buraco negro não aparece diretamente."
+  },
+  {
+    "id": "gaia-bh3",
+    "resource": "gaia_bh3",
+    "identifier": "File:Gaia BH3 PanSTARRS.jpg",
+    "credit": "PanSTARRS & Melina Thévenot",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gaia_BH3_PanSTARRS.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Gaia_BH3_PanSTARRS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "description": "Gaia BH3 (central star, also called LS II +14 13), is a binary consisting out of a giant star and a massive stellar black hole according to Panuzzo et al. 2024. The image only shows the star, the black hole is invisible. Filters: g, r, i Image Credit: PanSTARRS I created this image with SAO Image DS9 and Photoshop Elements",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo.",
+    "caption": "Imagem do sistema Gaia BH3: a estrela companheira aparece ao centro; o buraco negro é invisível nesta fotografia."
+  },
+  {
+    "id": "galaxia-de-andromeda",
+    "resource": "galaxia_de_andromeda",
+    "identifier": "GSFC_20171208_Archive_e000833",
+    "credit": "NASA, ESA, and G. Bacon (STScI)",
+    "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000833/GSFC_20171208_Archive_e000833~orig.jpg",
+    "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000833",
+    "title": "Hubble's High-Definition Panoramic View of the Andromeda Galaxy"
+  },
+  {
+    "id": "galaxia-do-cata-vento",
+    "resource": "galaxia_do_cata_vento",
+    "identifier": "PIA14403",
+    "credit": "NASA/JPL-Caltech/UCLA",
+    "url": "https://images-assets.nasa.gov/image/PIA14403/PIA14403~orig.jpg",
+    "source": "https://images.nasa.gov/details/PIA14403",
+    "title": "M 101: The Pinwheel Galaxy"
+  },
+  {
+    "id": "galaxia-do-redemoinho",
+    "resource": "galaxia_do_redemoinho",
+    "identifier": "PIA04230",
+    "credit": "NASA and The Hubble Heritage Team STScI/AURA Acknowledgement: N. Scoville Caltech and T. Rector NOAO",
+    "url": "https://images-assets.nasa.gov/image/PIA04230/PIA04230~orig.jpg",
+    "source": "https://images.nasa.gov/details/PIA04230",
+    "title": "Whirlpool Galaxy"
+  },
+  {
+    "id": "galaxia-do-triangulo",
+    "resource": "galaxia_do_triangulo",
+    "identifier": "GSFC_20171208_Archive_e001913",
+    "credit": "NASA/Swift Science Team/Stefan Immler",
+    "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001913/GSFC_20171208_Archive_e001913~orig.jpg",
+    "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001913",
+    "title": "The Triangulum"
+  },
+  {
+    "id": "galaxia-roda-de-carro",
+    "resource": "galaxia_roda_de_carro",
+    "identifier": "PIA03296",
+    "credit": "NASA/JPL-Caltech",
+    "url": "https://images-assets.nasa.gov/image/PIA03296/PIA03296~orig.jpg",
+    "source": "https://images.nasa.gov/details/PIA03296",
+    "title": "A Stellar Ripple"
+  },
+  {
+    "id": "galaxia-sombrero",
+    "resource": "galaxia_sombrero",
+    "identifier": "PIA15426",
+    "credit": "NASA/JPL-Caltech",
+    "url": "https://images-assets.nasa.gov/image/PIA15426/PIA15426~orig.jpg",
+    "source": "https://images.nasa.gov/details/PIA15426",
+    "title": "The Sombrero Galaxy Split Personality"
+  },
+  {
+    "id": "gemeos",
+    "resource": "gemeos",
+    "identifier": "File:Gemini (gem new).jpg",
+    "credit": "IAU and Sky & Telescope",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gemini_(gem_new).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Gemini_%28gem_new%29.jpg/1280px-Gemini_%28gem_new%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "description": "Gemini",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo."
+  },
+  {
+    "id": "girafa",
+    "resource": "mapa_cam",
+    "identifier": "cam",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/cam.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "golfinho",
+    "resource": "mapa_del",
+    "identifier": "del",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/del.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "grande-aglomerado-de-hercules",
+    "resource": "grande_aglomerado_de_hercules",
+    "identifier": "potw1011a",
+    "credit": "ESA/Hubble and NASA",
+    "source": "https://esahubble.org/images/potw1011a/",
+    "url": "https://cdn.esahubble.org/archives/images/screen/potw1011a.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo."
+  },
+  {
+    "id": "grande-nuvem-de-magalhaes",
+    "resource": "grande_nuvem_de_magalhaes",
+    "identifier": "eso1914a",
+    "credit": "ESO/VMC Survey",
+    "source": "https://www.eso.org/public/images/eso1914a/",
+    "url": "https://cdn.eso.org/images/screen/eso1914a.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo."
+  },
+  {
+    "id": "grou",
+    "resource": "mapa_gru",
+    "identifier": "gru",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/gru.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "hercules",
+    "resource": "mapa_her",
+    "identifier": "her",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/her.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "hiades",
+    "resource": "hiades",
+    "identifier": "File:The Hyades star cluster (noirlab2018e).jpg",
+    "credit": "NOIRLab/NSF/AURA/Digitized Sky Survey 2",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Hyades_star_cluster_(noirlab2018e).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/The_Hyades_star_cluster_%28noirlab2018e%29.jpg/1280px-The_Hyades_star_cluster_%28noirlab2018e%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "description": "Wide-field view of the Hyades star cluster created from images forming part of the Digitized Sky Survey 2.",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo."
+  },
+  {
+    "id": "hidra",
+    "resource": "mapa_hya",
+    "identifier": "hya",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/hya.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "hidra-macho",
+    "resource": "mapa_hyi",
+    "identifier": "hyi",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/hyi.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "indio",
+    "resource": "mapa_ind",
+    "identifier": "ind",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/ind.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "lagarto",
+    "resource": "mapa_lac",
+    "identifier": "lac",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/lac.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "leao",
+    "resource": "mapa_leo",
+    "identifier": "leo",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/leo.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "leao-menor",
+    "resource": "mapa_lmi",
+    "identifier": "lmi",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/lmi.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "lebre",
+    "resource": "mapa_lep",
+    "identifier": "lep",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/lep.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "libra",
+    "resource": "mapa_lib",
+    "identifier": "lib",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/lib.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "lince",
+    "resource": "mapa_lyn",
+    "identifier": "lyn",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/lyn.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "lira",
+    "resource": "mapa_lyr",
+    "identifier": "lyr",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/lyr.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "lobo",
+    "resource": "mapa_lup",
+    "identifier": "lup",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/lup.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "m87",
+    "resource": "m87",
+    "identifier": "eso1907a",
+    "credit": "EHT Collaboration",
+    "source": "https://www.eso.org/public/images/eso1907a/"
+  },
+  {
+    "id": "maquina-pneumatica",
+    "resource": "mapa_ant",
+    "identifier": "ant",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/ant.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "mesa",
+    "resource": "mapa_men",
+    "identifier": "men",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/men.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "microscopio",
+    "resource": "mapa_mic",
+    "identifier": "mic",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/mic.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "mosca",
+    "resource": "mapa_mus",
+    "identifier": "mus",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/mus.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "nebulosa-cabeca-de-cavalo",
+    "resource": "nebulosa_cabeca_de_cavalo",
+    "identifier": "GSFC_20171208_Archive_e001518",
+    "credit": "</b> NASA, ESA, and the Hubble Heritage Team (STScI/AURA)",
+    "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001518/GSFC_20171208_Archive_e001518~orig.jpg",
+    "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001518",
+    "title": "Horsehead Nebula"
+  },
+  {
+    "id": "nebulosa-da-aguia-pilares-da-criacao",
+    "resource": "nebulosa_da_aguia_pilares_da_criacao",
+    "identifier": "GSFC_20171208_Archive_e000842",
+    "credit": "NASA, ESA e Hubble Heritage Team (STScI/AURA)",
+    "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000842/GSFC_20171208_Archive_e000842~orig.jpg",
+    "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000842",
+    "title": "Hubble Goes High Def to Revisit the Iconic 'Pillars of Creation'"
+  },
+  {
+    "id": "nebulosa-da-borboleta",
+    "resource": "nebulosa_da_borboleta",
+    "identifier": "GSFC_20171208_Archive_e002086",
+    "credit": "NASA, ESA e A. Zijlstra (University of Manchester)",
+    "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002086/GSFC_20171208_Archive_e002086~orig.jpg",
+    "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002086",
+    "title": "Dying Star Shrouded by a Blanket of Hailstones Forms the Bug Nebula"
+  },
+  {
+    "id": "nebulosa-da-coruja",
+    "resource": "nebulosa_da_coruja",
+    "identifier": "File:Owl Nebula, M97, NGC 3587 (noao0310a).jpg",
+    "credit": "Karen Kwitter (Williams College), Ron Downes (STScI), You-Hua Chu (University of Illinois) and NOIRLab/NSF/AURA",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Owl_Nebula,_M97,_NGC_3587_(noao0310a).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Owl_Nebula%2C_M97%2C_NGC_3587_%28noao0310a%29.jpg/1280px-Owl_Nebula%2C_M97%2C_NGC_3587_%28noao0310a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "description": "This composite image of the Owl Nebula (also known as M97 or NGC3587) was created from three sets of narrowband images taken at the 0.6-meter Burrell Schmidt telescope at Kitt Peak National Observatory in June 1991. The colors in the image correspond to oxygen [O III] in blue, nitrogen [N II] in green, and hydrogen [H-alpha] in red.This image was the subject of NOAO Press Release 03-06.",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo."
+  },
+  {
+    "id": "nebulosa-da-helice",
+    "resource": "nebulosa_da_helice",
+    "identifier": "PIA15658",
+    "credit": "NASA/JPL-Caltech",
+    "url": "https://images-assets.nasa.gov/image/PIA15658/PIA15658~orig.jpg",
+    "source": "https://images.nasa.gov/details/PIA15658",
+    "title": "NGC 7293, the Helix Nebula"
+  },
+  {
+    "id": "nebulosa-da-lagoa",
+    "resource": "nebulosa_da_lagoa",
+    "identifier": "GSFC_20171208_Archive_e001955",
+    "credit": "NASA, ESA",
+    "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001955/GSFC_20171208_Archive_e001955~orig.jpg",
+    "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001955",
+    "title": "Hubble reveals heart of Lagoon Nebula"
+  },
+  {
+    "id": "nebulosa-da-roseta",
+    "resource": "nebulosa_da_roseta",
+    "identifier": "PIA09268",
+    "credit": "NASA/JPL-Caltech/Univ. of Ariz.",
+    "url": "https://images-assets.nasa.gov/image/PIA09268/PIA09268~orig.jpg",
+    "source": "https://images.nasa.gov/details/PIA09268",
+    "title": "Infrared Rose"
+  },
+  {
+    "id": "nebulosa-da-tarantula",
+    "resource": "nebulosa_da_tarantula",
+    "identifier": "PIA05062",
+    "credit": "NASA/JPL-Caltech/Cornell University and University of Leiden",
+    "url": "https://images-assets.nasa.gov/image/PIA05062/PIA05062~orig.jpg",
+    "source": "https://images.nasa.gov/details/PIA05062",
+    "title": "The Tarantula Nebula"
+  },
+  {
+    "id": "nebulosa-de-carina",
+    "resource": "nebulosa_de_carina",
+    "identifier": "carina_nebula",
+    "credit": "NASA ESA CSA STScI",
+    "url": "https://images-assets.nasa.gov/image/carina_nebula/carina_nebula~orig.png",
+    "source": "https://images.nasa.gov/details/carina_nebula",
+    "title": "James Webb Space Telescope NIRCam Image of the “Cosmic Cliffs” in Carina Nebula"
+  },
+  {
+    "id": "nebulosa-de-orion",
+    "resource": "nebulosa_de_orion",
+    "identifier": "PIA01322",
+    "credit": "NASA/JPL-Caltech/STScI",
+    "url": "https://images-assets.nasa.gov/image/PIA01322/PIA01322~orig.jpg",
+    "source": "https://images.nasa.gov/details/PIA01322",
+    "title": "Chaos at the Heart of Orion"
+  },
+  {
+    "id": "nebulosa-do-anel",
+    "resource": "nebulosa_do_anel",
+    "identifier": "heic1310a",
+    "credit": "NASA, ESA, and C. Robert O’Dell (Vanderbilt University)",
+    "source": "https://esahubble.org/images/heic1310a/",
+    "url": "https://cdn.esahubble.org/archives/images/screen/heic1310a.jpg"
+  },
+  {
+    "id": "nebulosa-do-anel-do-sul",
+    "resource": "nebulosa_do_anel_do_sul",
+    "identifier": "weic2207b",
+    "credit": "NASA, ESA, CSA, STScI, and the Webb ERO Production Team",
+    "source": "https://esawebb.org/images/weic2207b/",
+    "url": "https://cdn.esawebb.org/archives/images/screen/weic2207b.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo."
+  },
+  {
+    "id": "nebulosa-do-caranguejo",
+    "resource": "nebulosa_do_caranguejo",
+    "identifier": "PIA03606",
+    "credit": "NASA/ESA/JPL/Arizona State Univ.",
+    "url": "https://images-assets.nasa.gov/image/PIA03606/PIA03606~orig.jpg",
+    "source": "https://images.nasa.gov/details/PIA03606",
+    "title": "Most Detailed Image of the Crab Nebula"
+  },
+  {
+    "id": "nebulosa-do-haltere",
+    "resource": "nebulosa_do_haltere",
+    "identifier": "PIA04249",
+    "credit": "NASA/JPL/STScI",
+    "url": "https://images-assets.nasa.gov/image/PIA04249/PIA04249~orig.jpg",
+    "source": "https://images.nasa.gov/details/PIA04249",
+    "title": "Close-up of M27, the Dumbbell Nebula"
+  },
+  {
+    "id": "nebulosa-olho-de-gato",
+    "resource": "nebulosa_olho_de_gato",
+    "identifier": "GSFC_20171208_Archive_e002155",
+    "credit": "NASA, ESA, HEIC, and The Hubble Heritage Team (STScI/AURA) Acknowledgment: R. Corradi (Isaac Newton Group of Telescopes, Spain) and Z. Tsvetanov (NASA)",
+    "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002155/GSFC_20171208_Archive_e002155~orig.jpg",
+    "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002155",
+    "title": "Cat's Eye Nebula"
+  },
+  {
+    "id": "nebulosa-omega",
+    "resource": "nebulosa_omega",
+    "identifier": "eso1201a",
+    "credit": "ESO",
+    "source": "https://www.eso.org/public/images/eso1201a/",
+    "url": "https://cdn.eso.org/images/screen/eso1201a.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo."
+  },
+  {
+    "id": "nebulosa-trifida",
+    "resource": "nebulosa_trifida",
+    "identifier": "PIA07225 (recorte do painel óptico)",
+    "credit": "NASA/JPL-Caltech/NOAO",
+    "url": "https://images-assets.nasa.gov/image/PIA07225/PIA07225~orig.jpg",
+    "source": "https://images.nasa.gov/details/PIA07225",
+    "title": "New Views of a Familiar Beauty"
+  },
+  {
+    "id": "ofiuco-serpentario",
+    "resource": "mapa_oph",
+    "identifier": "oph",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/oph.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "oitante",
+    "resource": "mapa_oct",
+    "identifier": "oct",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/oct.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "omega-centauri",
+    "resource": "omega_centauri",
+    "identifier": "PIA13125",
+    "credit": "NASA/JPL-Caltech/UCLA",
+    "url": "https://images-assets.nasa.gov/image/PIA13125/PIA13125~orig.jpg",
+    "source": "https://images.nasa.gov/details/PIA13125",
+    "title": "Omega Centauri"
+  },
+  {
+    "id": "orion",
+    "resource": "mapa_ori",
+    "identifier": "ori",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/ori.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "pavao",
+    "resource": "mapa_pav",
+    "identifier": "pav",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/pav.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "pegaso",
+    "resource": "mapa_peg",
+    "identifier": "peg",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/peg.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "peixe-austral",
+    "resource": "mapa_psa",
+    "identifier": "psa",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/psa.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "peixe-voador",
+    "resource": "mapa_vol",
+    "identifier": "vol",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/vol.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "peixes",
+    "resource": "mapa_psc",
+    "identifier": "psc",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/psc.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "pequena-nuvem-de-magalhaes",
+    "resource": "pequena_nuvem_de_magalhaes",
+    "identifier": "PIA13124",
+    "credit": "NASA/JPL-Caltech/UCLA",
+    "url": "https://images-assets.nasa.gov/image/PIA13124/PIA13124~orig.jpg",
+    "source": "https://images.nasa.gov/details/PIA13124",
+    "title": "WISE View of a Wispy Cloud"
+  },
+  {
+    "id": "perseu",
+    "resource": "mapa_per",
+    "identifier": "per",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/per.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "pintor",
+    "resource": "mapa_pic",
+    "identifier": "pic",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/pic.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "pleiades",
+    "resource": "pleiades",
+    "identifier": "PIA09262",
+    "credit": "NASA/JPL-Caltech",
+    "url": "https://images-assets.nasa.gov/image/PIA09262/PIA09262~orig.jpg",
+    "source": "https://images.nasa.gov/details/PIA09262",
+    "title": "Pink Pleiades"
+  },
+  {
+    "id": "polux",
+    "resource": "polux",
+    "identifier": "File:Pollux-Star.jpg",
+    "credit": "Murgor Multoface",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Pollux-Star.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Pollux-Star.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "description": "Поллукс",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo."
+  },
+  {
+    "id": "pomba",
+    "resource": "mapa_col",
+    "identifier": "col",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/col.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "popa",
+    "resource": "mapa_pup",
+    "identifier": "pup",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/pup.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "presepio",
+    "resource": "presepio",
+    "identifier": "File:M44- The Beehive Cluster (noao-m44bash).jpg",
+    "credit": "KPNO/NOIRLab/NSF/AURA/Tom Bash and John Fox/Adam Block",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:M44-_The_Beehive_Cluster_(noao-m44bash).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/M44-_The_Beehive_Cluster_%28noao-m44bash%29.jpg/1280px-M44-_The_Beehive_Cluster_%28noao-m44bash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "description": "M44 is a beautiful open cluster in the center of the constellation Cancer. It can be seen as a faint nebulosity with the naked eye under good viewing conditions, and is easily resolved with a small pair of binoculars or telescope. In fact, this is one object frequently better suited for binoculars compared to a telescope, due to its large angular extent. Distance estimates for this cluster vary from 500-600 lightyears away, but astronomers are fairly confident in an age of about 600 million years old.This image was taken as part of Advanced Observing Program (AOP) program at Kitt Peak Visitor Center during 2014.",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo."
+  },
+  {
+    "id": "procyon",
+    "resource": "procyon",
+    "identifier": "File:Procyon A and Procyon B (29468251154).jpg",
+    "credit": "Giuseppe Donatiello",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Procyon_A_and_Procyon_B_(29468251154).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Procyon_A_and_Procyon_B_%2829468251154%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "description": "Procyon A and Procyon B Credit & Copyright: Giuseppe Donatiello J2000.0 07h 39m 18.11950s +05° 13′ 29.9552″ Procyon (α Canis Minoris), is the brightest star in Canis Minor. To the naked eye, it appears to be a single star, the 8th in the night sky with a mag. 0.34. It is a binary star system, consisting of a white main-sequence star of spectral type F5 IV–V, named Procyon A, and a faint and very difficult to detect white dwarf companion of spectral type DQZ, named Procyon B with mag. 10.7. The pair orbit with a period of 40.82 years along an elliptical orbit with an eccentricity of 0.407. The plane of their orbit is inclined at an angle of 31.1° to the line of sight with the Earth. Probably, this is the only image available in optical in which it appears Procyon B. 127ED doublet @f/45 MaxCam 1280",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo.",
+    "caption": "Registro telescópico de Procyon com as marcações de posição e órbita acrescentadas pelo fotógrafo."
+  },
+  {
+    "id": "proxima-centauri",
+    "resource": "proxima_centauri",
+    "identifier": "potw1343a",
+    "credit": "ESA/Hubble & NASA",
+    "source": "https://esahubble.org/images/potw1343a/",
+    "url": "https://cdn.esahubble.org/archives/images/screen/potw1343a.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo."
+  },
+  {
+    "id": "raposa",
+    "resource": "mapa_vul",
+    "identifier": "vul",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/vul.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "regulus",
+    "resource": "regulus",
+    "identifier": "File:Regulus and Leo I dwarf (Giuseppe Donatiello).jpg",
+    "credit": "Giuseppe Donatiello",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Regulus_and_Leo_I_dwarf_(Giuseppe_Donatiello).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Regulus_and_Leo_I_dwarf_%28Giuseppe_Donatiello%29.jpg/1280px-Regulus_and_Leo_I_dwarf_%28Giuseppe_Donatiello%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "description": "Regulus and Leo I dwarf (UGC 5470) Credit: Giuseppe Donatiello RA 10h 08m 22.311s Dec +11° 58′ 01.95″ Regulus , α Leonis (α Leo), is the brightest star in Leo and one of the brightest in the night sky, lying approximately 79 light-years from the Sun. RA: 10h 08m 27.4s Dec: +12° 18′ 27″ Leo I is a dwarf spheroidal galaxy in Leo at 820,000 light-years. It is part of the Local Group of galaxies as satellite of our Milky Way (properly, Galaxy) . It was discovered in 1950 by Albert George Wilson on photographic plates of the Palomar Observatory Sky Survey (POSS). The proximity of Regulus (Alfa Leo) and the low brightness make it very difficult to observe it. With Tair-3S 300mm f/4.5 telephoto array + EOS 4000D - 2h total exposure on Avalon M-zero observatory EQ mount)",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo.",
+    "caption": "Regulus e a galáxia anã Leo I no mesmo campo fotográfico."
+  },
+  {
+    "id": "relogio",
+    "resource": "mapa_hor",
+    "identifier": "hor",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/hor.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "reticulo",
+    "resource": "mapa_ret",
+    "identifier": "ret",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/ret.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "rigel",
+    "resource": "rigel",
+    "identifier": "File:Rigel 2007.jpg",
+    "credit": "Roberto Mura",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Rigel_2007.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Rigel_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "description": "Rigel",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo."
+  },
+  {
+    "id": "saco-de-carvao",
+    "resource": "saco_de_carvao",
+    "identifier": "b06",
+    "credit": "ESO/S. Brunier",
+    "source": "https://www.eso.org/public/images/b06/",
+    "url": "https://cdn.eso.org/images/screen/b06.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo."
+  },
+  {
+    "id": "sagitario",
+    "resource": "mapa_sgr",
+    "identifier": "sgr",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/sgr.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "sagitario-a",
+    "resource": "sagitario_a",
+    "identifier": "eso2208-eht-mwa",
+    "credit": "EHT Collaboration",
+    "source": "https://www.eso.org/public/images/eso2208-eht-mwa/"
+  },
+  {
+    "id": "serpente",
+    "resource": "serpente",
+    "identifier": "IAU Serpens Caput (sercp) + Serpens Cauda (sercd)",
+    "credit": "IAU and Sky & Telescope",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Serpens_Caput_(sercp).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Serpens_Caput_%28sercp%29.jpg/1280px-Serpens_Caput_%28sercp%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "description": "Serpens Caput",
+    "modifications": "Dois mapas oficiais justapostos e redimensionados, com compressão JPEG.",
+    "additionalSource": "https://commons.wikimedia.org/wiki/File:Serpens_Cauda_(sercd).jpg",
+    "caption": "Mapas oficiais das duas partes de Serpente: cabeça (Caput), à esquerda, e cauda (Cauda), à direita."
+  },
+  {
+    "id": "sextante",
+    "resource": "mapa_sex",
+    "identifier": "sex",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/sex.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "sigma-octantis-estrela-polar-do-sul",
+    "resource": "sigma_octantis_estrela_polar_do_sul",
+    "identifier": "DSS2 UKST Red — J2000 21:08:46.86357 -88:57:23.3983; 20 × 20 arcmin",
+    "credit": "Digitized Sky Survey / STScI / AURA; UK Schmidt Telescope / Anglo-Australian Observatory",
+    "source": "https://archive.stsci.edu/missions-and-data/dss--gsc",
+    "url": "https://archive.stsci.edu/cgi-bin/dss_search?v=poss2ukstu_red&r=21+08+46.86357&d=-88+57+23.3983&e=J2000&h=20&w=20&f=gif&c=none&fov=NONE",
+    "license": "Uso científico e educacional gratuito — DSS",
+    "licenseUrl": "https://outerspace.stsci.edu/pages/viewpage.action?pageId=450200309",
+    "modifications": "Recorte por coordenadas J2000; conversão do GIF para JPEG em tons de cinza.",
+    "caption": "Sigma Octantis no centro de um campo de 20 minutos de arco. Registro fotográfico DSS2 na faixa vermelha, exibido em tons de cinza."
+  },
+  {
+    "id": "sirius",
+    "resource": "sirius",
+    "identifier": "heic0516a",
+    "credit": "NASA, ESA, H. Bond (STScI) e M. Barstow (Universidade de Leicester)",
+    "source": "https://esahubble.org/images/heic0516a/"
+  },
+  {
+    "id": "spica",
+    "resource": "spica",
+    "identifier": "File:Spica DSS (cropped).png",
+    "credit": "Roberto Mura",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Spica_DSS_(cropped).png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Spica_DSS_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "description": "Spica in Virgo. Image created using the Aladin Sky Atlas software from the Strasbourg Astronomical Data Center and DSS (Digitized Sky Survey) data. DSS is one of the programs of STScI (Space Telescope Science Institute) whose files are in the public domain ( http://archive.stsci.edu/data_use.html )",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo."
+  },
+  {
+    "id": "taca",
+    "resource": "mapa_crt",
+    "identifier": "crt",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/crt.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "telescopio",
+    "resource": "mapa_tel",
+    "identifier": "tel",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/tel.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "ton-618",
+    "resource": "ton_618",
+    "identifier": "File:TON 618 PanSTARRS DR1 color.png",
+    "credit": "Panoramic Survey Telescope and Rapid Response System, Haleakalā Observatory, University of Hawaiʻi",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:TON_618_PanSTARRS_DR1_color.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/TON_618_PanSTARRS_DR1_color.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "description": "TON 618, from the Panoramic Survey Telescope and Rapid Response System Data Release 1 (DR1). Image retrieved via CDS-Aladin Lite.",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo.",
+    "caption": "Imagem do quasar TON 618, alimentado pelo buraco negro; não é uma foto do horizonte de eventos."
+  },
+  {
+    "id": "touro",
+    "resource": "mapa_tau",
+    "identifier": "tau",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/tau.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "triangulo",
+    "resource": "mapa_tri",
+    "identifier": "tri",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/tri.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "triangulo-austral",
+    "resource": "mapa_tra",
+    "identifier": "tra",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/tra.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "tucano",
+    "resource": "mapa_tuc",
+    "identifier": "tuc",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/tuc.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "unicornio",
+    "resource": "mapa_mon",
+    "identifier": "mon",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/mon.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "universo",
+    "resource": "universo",
+    "identifier": "webb_first_deep_field",
+    "credit": "NASA, ESA, CSA e STScI",
+    "url": "https://images-assets.nasa.gov/image/webb_first_deep_field/webb_first_deep_field~orig.png",
+    "source": "https://images.nasa.gov/details/webb_first_deep_field",
+    "title": "Webb_first_deep_field_SMACS_0723"
+  },
+  {
+    "id": "ursa-maior",
+    "resource": "mapa_uma",
+    "identifier": "uma",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/uma.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "ursa-menor",
+    "resource": "mapa_umi",
+    "identifier": "umi",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/umi.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "vega",
+    "resource": "vega",
+    "identifier": "File:Star-Vega.png",
+    "credit": "Chuck Ayoub",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Star-Vega.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Star-Vega.png/1280px-Star-Vega.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "description": "This is the star, Vega, the fifth brightest star in the sky. Captured by amateur astronomer Chuck Ayoub. Target: Vega Imaging Telescope: Celestron RASA (400 focal length) Focuser: Celestron Electronic Focuser Mount: Sky-Watcher EQ6-R Pro Imaging Camera: ZWO ASI533MC Color Total Exposure Time: 3 hours",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo."
+  },
+  {
+    "id": "vela",
+    "resource": "mapa_vel",
+    "identifier": "vel",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/vel.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "via-lactea",
+    "resource": "via_lactea",
+    "identifier": "eso0932a",
+    "credit": "ESO/S. Brunier",
+    "source": "https://www.eso.org/public/images/eso0932a/",
+    "url": "https://cdn.eso.org/images/screen/eso0932a.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo.",
+    "caption": "Panorama fotográfico da Via Láctea visto da Terra."
+  },
+  {
+    "id": "virgem",
+    "resource": "mapa_vir",
+    "identifier": "vir",
+    "credit": "IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg)",
+    "source": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "url": "https://noirlab.edu/public/media/archives/images/screen/vir.jpg",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "vy-canis-majoris",
+    "resource": "vy_canis_majoris",
+    "identifier": "eso1546a",
+    "credit": "ESO",
+    "source": "https://www.eso.org/public/images/eso1546a/",
+    "url": "https://cdn.eso.org/images/screen/eso1546a.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "modifications": "Redimensionamento e compressão JPEG; sem alteração do conteúdo.",
+    "caption": "Nuvens ao redor de VY Canis Majoris observadas pelo VLT; a estrela está ocultada pelo coronógrafo."
+  }
+]

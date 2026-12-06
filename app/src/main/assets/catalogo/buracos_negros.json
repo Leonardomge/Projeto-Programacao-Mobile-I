@@ -1,0 +1,120 @@
+[
+  {
+    "id": "sagitario-a",
+    "nome": "Sagitário A*",
+    "imagem": "sagitario_a",
+    "creditoImagem": "EHT Collaboration",
+    "tipo": "buraco negro supermassivo",
+    "constelacao": "Sagitário",
+    "distancia": "cerca de 26.000 al",
+    "massa": "cerca de 4 milhões de vezes a massa do Sol",
+    "descoberta": "fonte de rádio identificada em 1974; foto divulgada em 2022",
+    "descricao": "Sagitário A* é o buraco negro supermassivo no centro da Via Láctea. Em 2022, o Event Horizon Telescope divulgou a primeira imagem dele.",
+    "curiosidades": [
+      "Astrônomos acompanharam por décadas estrelas girando em volta dele, o que rendeu o Prêmio Nobel de Física de 2020 a Reinhard Genzel e Andrea Ghez.",
+      "A imagem foi feita combinando radiotelescópios de vários continentes, como se fossem um telescópio do tamanho da Terra.",
+      "Apesar da enorme massa, ele está \"calmo\" e consome pouco material."
+    ],
+    "fonteImagem": "https://www.eso.org/public/images/eso2208-eht-mwa/"
+  },
+  {
+    "id": "m87",
+    "nome": "M87*",
+    "imagem": "m87",
+    "creditoImagem": "EHT Collaboration",
+    "tipo": "buraco negro supermassivo",
+    "constelacao": "Virgem (na galáxia M87)",
+    "distancia": "cerca de 55 milhões de al",
+    "massa": "cerca de 6,5 bilhões de vezes a massa do Sol",
+    "descoberta": "primeira foto de um buraco negro, abril de 2019",
+    "descricao": "M87* fica no centro da galáxia gigante M87. Foi o primeiro buraco negro fotografado na história, pelo Event Horizon Telescope.",
+    "curiosidades": [
+      "A imagem mostra um anel de luz em volta de uma sombra escura, como a teoria de Einstein previa.",
+      "Lança um jato de partículas com cerca de 5.000 anos-luz de comprimento.",
+      "É mais de mil vezes mais massivo que Sagitário A*."
+    ],
+    "fonteImagem": "https://www.eso.org/public/images/eso1907a/"
+  },
+  {
+    "id": "cygnus-x-1",
+    "nome": "Cygnus X-1",
+    "imagem": "cygnus_x_1",
+    "creditoImagem": "NASA/CXC/SAO",
+    "tipo": "buraco negro estelar (em sistema binário)",
+    "constelacao": "Cisne",
+    "distancia": "cerca de 7.200 al",
+    "massa": "cerca de 21 vezes a massa do Sol",
+    "descoberta": "fonte de raios X descoberta em 1964",
+    "descricao": "Cygnus X-1 foi o primeiro objeto amplamente aceito como um buraco negro. Ele puxa gás de uma estrela supergigante azul que gira ao seu redor.",
+    "curiosidades": [
+      "Em 1974, Stephen Hawking apostou com o físico Kip Thorne que Cygnus X-1 não era um buraco negro; em 1990, Hawking admitiu que perdeu.",
+      "O gás puxado da estrela companheira esquenta a milhões de graus e brilha em raios X.",
+      "Ele gira muito rápido, quase na velocidade máxima possível para um buraco negro."
+    ],
+    "fonteImagem": "https://commons.wikimedia.org/wiki/File:Cygnus_X-1-_Still_a_%27Star%27_After_All_Those_Years_(2009-cygx1_-_cygx1).tiff",
+    "legendaImagem": "Observação em raios X do sistema Cygnus X-1 pelo Chandra, representada em cores.",
+    "licencaImagem": "Public domain"
+  },
+  {
+    "id": "gaia-bh1",
+    "nome": "Gaia BH1",
+    "imagem": "gaia_bh1",
+    "creditoImagem": "PanSTARRS & Melina Thévenot",
+    "tipo": "buraco negro estelar \"adormecido",
+    "constelacao": "Ofiúco",
+    "distancia": "cerca de 1.560 al",
+    "massa": "cerca de 10 vezes a massa do Sol",
+    "descoberta": "2022, pelo satélite Gaia",
+    "descricao": "Gaia BH1 é o buraco negro mais próximo da Terra conhecido. Não consome matéria, por isso não brilha; foi encontrado pelo movimento de uma estrela parecida com o Sol que gira ao seu redor.",
+    "curiosidades": [
+      "É chamado de \"adormecido\" porque não puxa gás e não emite raios X.",
+      "A estrela companheira leva cerca de 186 dias para dar uma volta nele.",
+      "Mesmo sendo o mais próximo conhecido, está longe demais para oferecer qualquer perigo."
+    ],
+    "fonteImagem": "https://commons.wikimedia.org/wiki/File:Gaia_BH1_PanSTARRS.jpg",
+    "legendaImagem": "Imagem do sistema Gaia BH1: a companheira estelar é visível; o buraco negro não aparece diretamente.",
+    "licencaImagem": "CC BY-SA 4.0",
+    "urlLicencaImagem": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "gaia-bh3",
+    "nome": "Gaia BH3",
+    "imagem": "gaia_bh3",
+    "creditoImagem": "PanSTARRS & Melina Thévenot",
+    "tipo": "buraco negro estelar \"adormecido",
+    "constelacao": "Águia",
+    "distancia": "cerca de 1.900 al",
+    "massa": "cerca de 33 vezes a massa do Sol",
+    "descoberta": "2024, pelo satélite Gaia",
+    "descricao": "Gaia BH3 é o buraco negro estelar mais massivo conhecido na Via Láctea. Foi descoberto pelo \"balanço\" de uma estrela antiga que gira em volta dele.",
+    "curiosidades": [
+      "Provavelmente surgiu da morte de uma estrela muito antiga, pobre em elementos pesados.",
+      "Sua massa é parecida com a dos buracos negros cujas fusões são detectadas por ondas gravitacionais.",
+      "Foi encontrado enquanto os cientistas checavam os dados do Gaia antes de uma publicação."
+    ],
+    "fonteImagem": "https://commons.wikimedia.org/wiki/File:Gaia_BH3_PanSTARRS.jpg",
+    "legendaImagem": "Imagem do sistema Gaia BH3: a estrela companheira aparece ao centro; o buraco negro é invisível nesta fotografia.",
+    "licencaImagem": "CC BY-SA 4.0",
+    "urlLicencaImagem": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "ton-618",
+    "nome": "TON 618",
+    "imagem": "ton_618",
+    "creditoImagem": "Panoramic Survey Telescope and Rapid Response System, Haleakalā Observatory, University of Hawaiʻi",
+    "tipo": "buraco negro ultramassivo (no centro de um quasar)",
+    "constelacao": "Cães de Caça",
+    "distancia": "a luz levou cerca de 10,8 bilhões de anos para chegar até nós",
+    "massa": "estimada em dezenas de bilhões de vezes a massa do Sol",
+    "descoberta": "identificado como quasar em 1970",
+    "descricao": "TON 618 está entre os buracos negros mais massivos conhecidos. Ele alimenta um quasar, um núcleo de galáxia extremamente brilhante.",
+    "curiosidades": [
+      "O quasar brilha mais que trilhões de sóis juntos.",
+      "Seu horizonte de eventos seria maior que a órbita de Netuno, várias vezes.",
+      "Vemos TON 618 como ele era quando o Universo tinha menos de um quarto da idade atual."
+    ],
+    "fonteImagem": "https://commons.wikimedia.org/wiki/File:TON_618_PanSTARRS_DR1_color.png",
+    "legendaImagem": "Imagem do quasar TON 618, alimentado pelo buraco negro; não é uma foto do horizonte de eventos.",
+    "licencaImagem": "Public domain"
+  }
+]

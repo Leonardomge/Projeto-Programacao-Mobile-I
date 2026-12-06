@@ -1,12 +1,8 @@
 <resources>
 
-    <style name="Theme.SistemaSolar" parent="Theme.Material3.Dark.NoActionBar">
+    <style name="Theme.SistemaSolar" parent="android:style/Theme.Material.NoActionBar">
         <item name="android:colorBackground">@color/dark_blue</item>
-        <item name="colorSurface">@color/dark_blue_surface</item>
-        <item name="colorOnBackground">@color/white</item>
-        <item name="colorOnSurface">@color/white</item>
-        <item name="colorPrimary">@color/red</item>
-        <item name="colorOnPrimary">@color/white</item>
-        <item name="android:textViewStyle">@style/WhiteTextView</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
     </style>
 </resources>

@@ -1,0 +1,140 @@
+[
+  {
+    "id": "nebulosa-do-anel",
+    "nome": "Nebulosa do Anel",
+    "imagem": "nebulosa_do_anel",
+    "creditoImagem": "NASA, ESA, and C. Robert O’Dell (Vanderbilt University)",
+    "numeroMessier": 57,
+    "numeroNgc": 6720,
+    "constelacao": "Lira",
+    "distancia": "cerca de 2.500 al",
+    "magnitudeAparente": 8.8,
+    "visivelAOlhoNu": false,
+    "descricao": "A Nebulosa do Anel é uma das nebulosas planetárias mais conhecidas: um anel de gás brilhante expelido por uma estrela que está morrendo.",
+    "curiosidades": [
+      "Foi descoberta em 1779 pelo francês Antoine Darquier, que a comparou a um planeta apagado.",
+      "Na verdade, ela tem forma de barril ou rosquinha, e nós a vemos de frente.",
+      "O James Webb fotografou o anel em 2023 com detalhes nunca vistos."
+    ],
+    "fonteImagem": "https://esahubble.org/images/heic1310a/"
+  },
+  {
+    "id": "nebulosa-da-helice",
+    "nome": "Nebulosa da Hélice",
+    "imagem": "nebulosa_da_helice",
+    "creditoImagem": "NASA/JPL-Caltech",
+    "numeroMessier": null,
+    "numeroNgc": 7293,
+    "constelacao": "Aquário",
+    "distancia": "cerca de 650 al",
+    "magnitudeAparente": 7.6,
+    "visivelAOlhoNu": false,
+    "descricao": "A Nebulosa da Hélice é uma das nebulosas planetárias mais próximas da Terra. Por sua aparência, ganhou o apelido de \"Olho de Deus\".",
+    "curiosidades": [
+      "No céu, ela parece quase do tamanho da Lua cheia, mas é muito fraca.",
+      "Fotos do Hubble mostraram milhares de \"cometas\" de gás nela: nós de gás com caudas.",
+      "A estrela central é uma anã branca que já foi parecida com o Sol."
+    ],
+    "fonteImagem": "https://images.nasa.gov/details/PIA15658"
+  },
+  {
+    "id": "nebulosa-do-haltere",
+    "nome": "Nebulosa do Haltere",
+    "imagem": "nebulosa_do_haltere",
+    "creditoImagem": "NASA/JPL/STScI",
+    "numeroMessier": 27,
+    "numeroNgc": 6853,
+    "constelacao": "Raposa",
+    "distancia": "cerca de 1.360 al",
+    "magnitudeAparente": 7.5,
+    "visivelAOlhoNu": false,
+    "observacaoVisibilidade": "Visível com binóculos",
+    "descricao": "A Nebulosa do Haltere foi a primeira nebulosa planetária descoberta, por Charles Messier, em 1764.",
+    "curiosidades": [
+      "O nome vem do formato parecido com um haltere de academia.",
+      "Também é chamada de Nebulosa da Maçã Comida.",
+      "É uma das nebulosas planetárias mais fáceis de ver com binóculos ou pequenos telescópios."
+    ],
+    "fonteImagem": "https://images.nasa.gov/details/PIA04249"
+  },
+  {
+    "id": "nebulosa-olho-de-gato",
+    "nome": "Nebulosa Olho de Gato",
+    "imagem": "nebulosa_olho_de_gato",
+    "creditoImagem": "NASA, ESA, HEIC, and The Hubble Heritage Team (STScI/AURA) Acknowledgment: R. Corradi (Isaac Newton Group of Telescopes, Spain) and Z. Tsvetanov (NASA)",
+    "numeroMessier": null,
+    "numeroNgc": 6543,
+    "constelacao": "Dragão",
+    "distancia": "cerca de 3.300 al",
+    "magnitudeAparente": 8.1,
+    "visivelAOlhoNu": false,
+    "descricao": "A Nebulosa Olho de Gato é uma das nebulosas planetárias com estrutura mais complexa, com conchas, bolhas e jatos de gás.",
+    "curiosidades": [
+      "Em 1864, William Huggins analisou sua luz e provou que nebulosas como ela são feitas de gás, e não de estrelas.",
+      "O Hubble mostrou pelo menos 11 anéis de gás ao redor dela, como camadas de uma cebola.",
+      "A estrela central continua expelindo gás em ventos muito rápidos."
+    ],
+    "fonteImagem": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002155"
+  },
+  {
+    "id": "nebulosa-do-anel-do-sul",
+    "nome": "Nebulosa do Anel do Sul",
+    "imagem": "nebulosa_do_anel_do_sul",
+    "creditoImagem": "NASA, ESA, CSA, STScI, and the Webb ERO Production Team",
+    "numeroMessier": null,
+    "numeroNgc": 3132,
+    "constelacao": "Vela",
+    "distancia": "cerca de 2.500 al",
+    "magnitudeAparente": 9.9,
+    "visivelAOlhoNu": false,
+    "descricao": "A Nebulosa do Anel do Sul ficou famosa por estar entre as primeiras imagens do telescópio James Webb, divulgadas em julho de 2022.",
+    "curiosidades": [
+      "O James Webb revelou que a estrela que formou a nebulosa está escondida em poeira, ao lado de uma estrela companheira.",
+      "Também é chamada de Nebulosa dos Oito Estouros, por causa das camadas que lembram o número oito.",
+      "As camadas de gás foram expelidas ao longo de milhares de anos."
+    ],
+    "fonteImagem": "https://esawebb.org/images/weic2207b/",
+    "licencaImagem": "CC BY 4.0",
+    "urlLicencaImagem": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "nebulosa-da-borboleta",
+    "nome": "Nebulosa da Borboleta",
+    "imagem": "nebulosa_da_borboleta",
+    "creditoImagem": "NASA, ESA e A. Zijlstra (University of Manchester)",
+    "numeroMessier": null,
+    "numeroNgc": 6302,
+    "constelacao": "Escorpião",
+    "distancia": "cerca de 3.400 al",
+    "magnitudeAparente": 9.6,
+    "visivelAOlhoNu": false,
+    "descricao": "A Nebulosa da Borboleta tem duas \"asas\" de gás que se estendem por cerca de 2 anos-luz e se movem a mais de 950 mil km/h.",
+    "curiosidades": [
+      "A estrela central é uma das mais quentes conhecidas, com cerca de 250.000 °C.",
+      "Uma faixa grossa de poeira esconde a estrela central e dá forma às asas.",
+      "O Hubble fez uma imagem famosa dela em 2009."
+    ],
+    "fonteImagem": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002086"
+  },
+  {
+    "id": "nebulosa-da-coruja",
+    "nome": "Nebulosa da Coruja",
+    "imagem": "nebulosa_da_coruja",
+    "creditoImagem": "Karen Kwitter (Williams College), Ron Downes (STScI), You-Hua Chu (University of Illinois) and NOIRLab/NSF/AURA",
+    "numeroMessier": 97,
+    "numeroNgc": 3587,
+    "constelacao": "Ursa Maior",
+    "distancia": "cerca de 2.000 al",
+    "magnitudeAparente": 9.9,
+    "visivelAOlhoNu": false,
+    "descricao": "A Nebulosa da Coruja tem duas manchas escuras que parecem os olhos de uma coruja.",
+    "curiosidades": [
+      "Os \"olhos\" são regiões com menos gás dentro da nebulosa.",
+      "Foi descoberta em 1781 por Pierre Méchain, colega de Charles Messier.",
+      "Tem cerca de 8 mil anos, uma idade jovem para nebulosas planetárias."
+    ],
+    "fonteImagem": "https://commons.wikimedia.org/wiki/File:Owl_Nebula,_M97,_NGC_3587_(noao0310a).jpg",
+    "licencaImagem": "CC BY 4.0",
+    "urlLicencaImagem": "https://creativecommons.org/licenses/by/4.0"
+  }
+]

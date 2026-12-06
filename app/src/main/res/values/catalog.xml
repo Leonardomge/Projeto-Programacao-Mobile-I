@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="category_solar">Sistema Solar</string>
+    <string name="category_stars">Estrelas</string>
+    <string name="category_constellations">Constelações</string>
+    <string name="category_deep_sky">Céu Profundo</string>
+    <string name="category_nebulae">Nebulosas</string>
+    <string name="category_planetary">Nebulosas Planetárias</string>
+    <string name="category_clusters">Aglomerados</string>
+    <string name="category_galaxies">Galáxias</string>
+    <string name="category_black_holes">Buracos Negros</string>
+    <!-- Texto literal exigido pela especificação. -->
+    <string name="loading_catalog" tools:ignore="TypographyEllipsis">Carregando catálogo...</string>
+    <string name="catalog_error">Não foi possível carregar o catálogo.</string>
+    <string name="catalog_empty">Este catálogo ainda não tem itens.</string>
+    <string name="search_empty">Nenhum resultado para \"%1$s\"</string>
+    <string name="clear_search">Limpar busca</string>
+    <string name="search_hint">Buscar por nome</string>
+    <string name="retry">Tentar novamente</string>
+    <string name="not_found">Corpo celeste não encontrado.</string>
+    <string name="zodiac_section">Zodíaco</string>
+    <string name="highlights_section">Destaques</string>
+    <string name="other_constellations_section">Demais constelações</string>
+    <string name="zodiac_explanation">As datas em que o Sol passa por cada constelação são as astronômicas (limites oficiais da IAU) e diferem dos signos da astrologia, porque o eixo da Terra mudou de direção nos últimos 2 mil anos (precessão).</string>
+    <string name="notable_objects">Objetos notáveis</string>
+    <string name="designation">Designação</string>
+    <string name="constellation">Constelação</string>
+    <string name="object_type">Tipo</string>
+    <string name="distance">Distância</string>
+    <string name="magnitude">Magnitude aparente</string>
+    <string name="magnitude_note">Quanto menor o número, mais brilhante.</string>
+    <string name="naked_eye">Visível a olho nu</string>
+    <string name="yes">Sim</string>
+    <string name="no">Não</string>
+    <string name="latin_name">Nome em latim</string>
+    <string name="abbreviation">Abreviação</string>
+    <string name="hemisphere">Hemisfério</string>
+    <string name="best_season">Melhor época para ver no Brasil</string>
+    <string name="brightest_star">Estrela mais brilhante</string>
+    <string name="is_zodiac">Faz parte do Zodíaco</string>
+    <string name="origin">Origem</string>
+    <string name="messier_catalog">Catálogo Messier</string>
+    <string name="ngc_catalog">Catálogo NGC</string>
+    <string name="mass">Massa</string>
+    <string name="discovery">Descoberta</string>
+    <string name="illustration_description">Ilustração de %1$s</string>
+    <string name="map_description">Mapa de %1$s</string>
+    <string name="universe_image_description">Primeiro Campo Profundo do Webb: galáxias no aglomerado SMACS 0723</string>
+    <string name="universe_image_credit">NASA, ESA, CSA e STScI</string>
+    <string name="solar_image_credit">NASA/JPL</string>
+</resources>

@@ -1,9 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
     <color name="dark_blue">#FF0A1033</color>
-    <color name="dark_blue_surface">#FF161F4F</color>
-    <color name="light_blue">#FFB7C3F3</color>
-    <color name="red">#FFD32F2F</color>
 </resources>

@@ -1,0 +1,210 @@
+[
+  {
+    "id": "via-lactea",
+    "nome": "Via Láctea",
+    "imagem": "via_lactea",
+    "creditoImagem": "ESO/S. Brunier",
+    "numeroMessier": null,
+    "numeroNgc": null,
+    "tipo": "galáxia espiral barrada",
+    "constelacao": "O centro fica na direção de Sagitário",
+    "distancia": "Estamos dentro dela, a cerca de 26.000 al do centro",
+    "tamanho": "cerca de 100.000 al de diâmetro",
+    "visivelAOlhoNu": true,
+    "descricao": "A Via Láctea é a nossa galáxia, com centenas de bilhões de estrelas. Em céus escuros, aparece como uma faixa clara atravessando o céu, que é o disco da galáxia visto de dentro.",
+    "curiosidades": [
+      "O Sol leva cerca de 230 milhões de anos para dar uma volta completa ao redor do centro da galáxia.",
+      "No centro há um buraco negro supermassivo, Sagitário A*, com cerca de 4 milhões de vezes a massa do Sol.",
+      "No Brasil, a parte mais bonita da Via Láctea aparece nas noites de inverno, sobre o Escorpião e Sagitário."
+    ],
+    "fonteImagem": "https://www.eso.org/public/images/eso0932a/",
+    "legendaImagem": "Panorama fotográfico da Via Láctea visto da Terra.",
+    "licencaImagem": "CC BY 4.0",
+    "urlLicencaImagem": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "galaxia-de-andromeda",
+    "nome": "Galáxia de Andrômeda",
+    "imagem": "galaxia_de_andromeda",
+    "creditoImagem": "NASA, ESA, and G. Bacon (STScI)",
+    "numeroMessier": 31,
+    "numeroNgc": 224,
+    "tipo": "galáxia espiral",
+    "constelacao": "Andrômeda",
+    "distancia": "cerca de 2,5 milhões de al",
+    "tamanho": "cerca de 220.000 al",
+    "magnitudeAparente": 3.4,
+    "visivelAOlhoNu": true,
+    "observacaoVisibilidade": "Sim, em céu escuro",
+    "descricao": "Andrômeda é a grande galáxia mais próxima da Via Láctea e o objeto mais distante que a maioria das pessoas consegue ver a olho nu.",
+    "curiosidades": [
+      "Em 1923, Edwin Hubble provou que Andrômeda é outra galáxia, mostrando que o Universo é muito maior que a Via Láctea.",
+      "Tem cerca de 1 trilhão de estrelas.",
+      "Andrômeda e a Via Láctea estão se aproximando e podem se fundir daqui a alguns bilhões de anos."
+    ],
+    "fonteImagem": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000833"
+  },
+  {
+    "id": "galaxia-do-triangulo",
+    "nome": "Galáxia do Triângulo",
+    "imagem": "galaxia_do_triangulo",
+    "creditoImagem": "NASA/Swift Science Team/Stefan Immler",
+    "numeroMessier": 33,
+    "numeroNgc": 598,
+    "tipo": "galáxia espiral",
+    "constelacao": "Triângulo",
+    "distancia": "cerca de 2,7 milhões de al",
+    "magnitudeAparente": 5.7,
+    "visivelAOlhoNu": true,
+    "observacaoVisibilidade": "Só em céu muito escuro",
+    "descricao": "A Galáxia do Triângulo é a terceira maior do Grupo Local, depois de Andrômeda e da Via Láctea.",
+    "curiosidades": [
+      "Em céus excepcionalmente escuros, pode ser um dos objetos mais distantes visíveis a olho nu.",
+      "Tem uma enorme região de formação de estrelas, NGC 604, muito maior que a Nebulosa de Órion.",
+      "Pode estar orbitando a Galáxia de Andrômeda."
+    ],
+    "fonteImagem": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001913"
+  },
+  {
+    "id": "grande-nuvem-de-magalhaes",
+    "nome": "Grande Nuvem de Magalhães",
+    "imagem": "grande_nuvem_de_magalhaes",
+    "creditoImagem": "ESO/VMC Survey",
+    "numeroMessier": null,
+    "numeroNgc": null,
+    "tipo": "galáxia irregular (satélite da Via Láctea)",
+    "constelacao": "Dourado e Mesa",
+    "distancia": "cerca de 160.000 al",
+    "magnitudeAparente": 0.9,
+    "visivelAOlhoNu": true,
+    "descricao": "A Grande Nuvem de Magalhães é uma galáxia satélite da Via Láctea, visível a olho nu do hemisfério sul como uma nuvem clara no céu.",
+    "curiosidades": [
+      "O nome vem da expedição de Fernão de Magalhães (1519-1522), mas povos do hemisfério sul a conheciam muito antes.",
+      "Abriga a Nebulosa da Tarântula, a região de formação de estrelas mais ativa do Grupo Local.",
+      "Em 1987, uma estrela explodiu nela (Supernova 1987A) e pôde ser vista a olho nu."
+    ],
+    "fonteImagem": "https://www.eso.org/public/images/eso1914a/",
+    "licencaImagem": "CC BY 4.0",
+    "urlLicencaImagem": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "pequena-nuvem-de-magalhaes",
+    "nome": "Pequena Nuvem de Magalhães",
+    "imagem": "pequena_nuvem_de_magalhaes",
+    "creditoImagem": "NASA/JPL-Caltech/UCLA",
+    "numeroMessier": null,
+    "numeroNgc": 292,
+    "tipo": "galáxia anã irregular (satélite da Via Láctea)",
+    "constelacao": "Tucano",
+    "distancia": "cerca de 200.000 al",
+    "magnitudeAparente": 2.7,
+    "visivelAOlhoNu": true,
+    "descricao": "A Pequena Nuvem de Magalhães é outra galáxia satélite da Via Láctea, visível a olho nu do hemisfério sul, perto do aglomerado 47 Tucanae.",
+    "curiosidades": [
+      "Nela, Henrietta Leavitt descobriu em 1912 a relação entre o brilho e o período das estrelas Cefeidas, usada até hoje para medir distâncias no Universo.",
+      "Está sendo deformada pela gravidade da Via Láctea e da Grande Nuvem.",
+      "Do Brasil, é melhor vista nas noites de primavera."
+    ],
+    "fonteImagem": "https://images.nasa.gov/details/PIA13124"
+  },
+  {
+    "id": "galaxia-sombrero",
+    "nome": "Galáxia Sombrero",
+    "imagem": "galaxia_sombrero",
+    "creditoImagem": "NASA/JPL-Caltech",
+    "numeroMessier": 104,
+    "numeroNgc": 4594,
+    "tipo": "galáxia espiral (ou lenticular)",
+    "constelacao": "Virgem",
+    "distancia": "cerca de 31 milhões de al",
+    "magnitudeAparente": 8.0,
+    "visivelAOlhoNu": false,
+    "descricao": "A Galáxia Sombrero tem um núcleo brilhante e uma faixa escura de poeira que a fazem parecer um chapéu mexicano visto de lado.",
+    "curiosidades": [
+      "No centro há um buraco negro com cerca de 1 bilhão de vezes a massa do Sol.",
+      "Em 2024, o James Webb mostrou o anel de poeira em infravermelho com detalhes nunca vistos.",
+      "Foi uma das primeiras galáxias em que se mediu um grande afastamento da Terra, um dos sinais que levaram à descoberta da expansão do Universo."
+    ],
+    "fonteImagem": "https://images.nasa.gov/details/PIA15426"
+  },
+  {
+    "id": "galaxia-do-redemoinho",
+    "nome": "Galáxia do Redemoinho",
+    "imagem": "galaxia_do_redemoinho",
+    "creditoImagem": "NASA and The Hubble Heritage Team STScI/AURA Acknowledgement: N. Scoville Caltech and T. Rector NOAO",
+    "numeroMessier": 51,
+    "numeroNgc": 5194,
+    "tipo": "galáxia espiral em interação",
+    "constelacao": "Cães de Caça",
+    "distancia": "cerca de 31 milhões de al",
+    "magnitudeAparente": 8.4,
+    "visivelAOlhoNu": false,
+    "descricao": "A Galáxia do Redemoinho é uma das espirais mais bonitas do céu, com braços bem definidos e uma pequena galáxia companheira, NGC 5195.",
+    "curiosidades": [
+      "Em 1845, Lord Rosse desenhou seus braços em espiral: foi a primeira vez que alguém viu essa forma numa \"nebulosa\".",
+      "A galáxia companheira está puxando um dos braços espirais com sua gravidade.",
+      "Já teve várias supernovas observadas desde 1994."
+    ],
+    "fonteImagem": "https://images.nasa.gov/details/PIA04230"
+  },
+  {
+    "id": "galaxia-do-cata-vento",
+    "nome": "Galáxia do Cata-Vento",
+    "imagem": "galaxia_do_cata_vento",
+    "creditoImagem": "NASA/JPL-Caltech/UCLA",
+    "numeroMessier": 101,
+    "numeroNgc": 5457,
+    "tipo": "galáxia espiral",
+    "constelacao": "Ursa Maior",
+    "distancia": "cerca de 21 milhões de al",
+    "magnitudeAparente": 7.9,
+    "visivelAOlhoNu": false,
+    "descricao": "A Galáxia do Cata-Vento é uma grande espiral vista de frente, quase duas vezes maior que a Via Láctea.",
+    "curiosidades": [
+      "Em maio de 2023, uma supernova (SN 2023ixf) explodiu nela, uma das mais próximas da década.",
+      "Seus braços espirais têm muitas regiões rosadas de formação de estrelas.",
+      "Tem cerca de 1 trilhão de estrelas."
+    ],
+    "fonteImagem": "https://images.nasa.gov/details/PIA14403"
+  },
+  {
+    "id": "centaurus-a",
+    "nome": "Centaurus A",
+    "imagem": "centaurus_a",
+    "creditoImagem": "NASA/JPL-Caltech/SSC",
+    "numeroMessier": null,
+    "numeroNgc": 5128,
+    "tipo": "galáxia elíptica peculiar (galáxia ativa)",
+    "constelacao": "Centauro",
+    "distancia": "cerca de 12 milhões de al",
+    "magnitudeAparente": 6.8,
+    "visivelAOlhoNu": false,
+    "observacaoVisibilidade": "Visível com binóculos",
+    "descricao": "Centaurus A é uma galáxia gigante com uma faixa de poeira no meio e jatos enormes de partículas lançados pelo buraco negro central.",
+    "curiosidades": [
+      "É uma das fontes de rádio mais fortes do céu.",
+      "Os jatos saem de um buraco negro com cerca de 55 milhões de vezes a massa do Sol.",
+      "A faixa de poeira é provavelmente o resto de uma galáxia espiral que ela engoliu."
+    ],
+    "fonteImagem": "https://images.nasa.gov/details/PIA07912"
+  },
+  {
+    "id": "galaxia-roda-de-carro",
+    "nome": "Galáxia Roda de Carro",
+    "imagem": "galaxia_roda_de_carro",
+    "creditoImagem": "NASA/JPL-Caltech",
+    "numeroMessier": null,
+    "numeroNgc": null,
+    "tipo": "galáxia em anel",
+    "constelacao": "Escultor",
+    "distancia": "cerca de 500 milhões de al",
+    "visivelAOlhoNu": false,
+    "descricao": "A Galáxia Roda de Carro tem a forma de uma roda com raios, criada por uma colisão com uma galáxia menor.",
+    "curiosidades": [
+      "A colisão aconteceu há cerca de 400 milhões de anos e criou ondas de formação de estrelas, como pedras jogadas num lago.",
+      "O James Webb fez uma imagem detalhada dela em 2022.",
+      "Antes da colisão, ela era provavelmente uma galáxia espiral comum."
+    ],
+    "fonteImagem": "https://images.nasa.gov/details/PIA03296"
+  }
+]

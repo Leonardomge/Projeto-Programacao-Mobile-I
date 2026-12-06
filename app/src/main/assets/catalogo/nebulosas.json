@@ -1,0 +1,229 @@
+[
+  {
+    "id": "nebulosa-de-orion",
+    "nome": "Nebulosa de Órion",
+    "imagem": "nebulosa_de_orion",
+    "creditoImagem": "NASA/JPL-Caltech/STScI",
+    "numeroMessier": 42,
+    "numeroNgc": 1976,
+    "tipo": "nebulosa de emissão (região de formação de estrelas)",
+    "constelacao": "Órion",
+    "distancia": "cerca de 1.344 al",
+    "tamanho": "cerca de 24 al de diâmetro",
+    "magnitudeAparente": 4.0,
+    "visivelAOlhoNu": true,
+    "descricao": "A Nebulosa de Órion é o berçário de estrelas de grande porte mais próximo da Terra. Fica na \"espada\" de Órion e, a olho nu, parece uma estrela um pouco borrada.",
+    "curiosidades": [
+      "No centro há um grupo de quatro estrelas jovens e muito quentes, o Trapézio, que ilumina toda a nebulosa.",
+      "O Hubble e o James Webb encontraram nela centenas de discos de gás e poeira onde planetas podem estar se formando.",
+      "É um dos objetos mais fotografados do céu e é fácil de ver com binóculos no verão brasileiro."
+    ],
+    "fonteImagem": "https://images.nasa.gov/details/PIA01322"
+  },
+  {
+    "id": "nebulosa-trifida",
+    "nome": "Nebulosa Trífida",
+    "imagem": "nebulosa_trifida",
+    "creditoImagem": "NASA/JPL-Caltech/NOAO",
+    "numeroMessier": 20,
+    "numeroNgc": 6514,
+    "tipo": "nebulosa de emissão, reflexão e escura",
+    "constelacao": "Sagitário",
+    "distancia": "cerca de 4.100 al",
+    "magnitudeAparente": 6.3,
+    "visivelAOlhoNu": false,
+    "observacaoVisibilidade": "Visível com binóculos ou telescópio",
+    "descricao": "A Nebulosa Trífida reúne, num só lugar, os três tipos de nebulosa: uma parte vermelha que brilha, uma parte azul que reflete luz e faixas escuras de poeira.",
+    "curiosidades": [
+      "O nome significa \"dividida em três\", por causa das faixas escuras que separam a parte vermelha em três lóbulos.",
+      "Charles Messier a catalogou em 1764.",
+      "Fica perto da Nebulosa da Lagoa, e as duas costumam aparecer juntas nas fotos."
+    ],
+    "fonteImagem": "https://images.nasa.gov/details/PIA07225"
+  },
+  {
+    "id": "nebulosa-da-lagoa",
+    "nome": "Nebulosa da Lagoa",
+    "imagem": "nebulosa_da_lagoa",
+    "creditoImagem": "NASA, ESA",
+    "numeroMessier": 8,
+    "numeroNgc": 6523,
+    "tipo": "nebulosa de emissão",
+    "constelacao": "Sagitário",
+    "distancia": "cerca de 4.100 al",
+    "magnitudeAparente": 6.0,
+    "visivelAOlhoNu": true,
+    "observacaoVisibilidade": "Sim, em céu escuro",
+    "descricao": "A Nebulosa da Lagoa é uma grande nuvem de gás onde estrelas estão nascendo. Em céus escuros, aparece a olho nu como uma mancha clara na Via Láctea.",
+    "curiosidades": [
+      "O nome vem de uma faixa escura de poeira que lembra uma lagoa no meio da nuvem.",
+      "Tem um aglomerado de estrelas jovens, NGC 6530, formado a partir do próprio gás da nebulosa.",
+      "No inverno brasileiro, ela passa quase sobre nossas cabeças."
+    ],
+    "fonteImagem": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001955"
+  },
+  {
+    "id": "nebulosa-da-aguia-pilares-da-criacao",
+    "nome": "Nebulosa da Águia (Pilares da Criação)",
+    "imagem": "nebulosa_da_aguia_pilares_da_criacao",
+    "creditoImagem": "NASA, ESA e Hubble Heritage Team (STScI/AURA)",
+    "numeroMessier": 16,
+    "numeroNgc": 6611,
+    "tipo": "nebulosa de emissão com aglomerado aberto",
+    "constelacao": "Serpente",
+    "distancia": "cerca de 5.700 al",
+    "magnitudeAparente": 6.0,
+    "visivelAOlhoNu": false,
+    "descricao": "A Nebulosa da Águia é famosa pelos \"Pilares da Criação\", colunas gigantes de gás e poeira onde novas estrelas se formam.",
+    "curiosidades": [
+      "A foto dos Pilares da Criação feita pelo Hubble em 1995 é uma das imagens astronômicas mais famosas da história; o James Webb fez uma nova versão em 2022.",
+      "O pilar mais alto tem cerca de 4 anos-luz de comprimento.",
+      "A luz das estrelas jovens está lentamente \"evaporando\" os pilares."
+    ],
+    "fonteImagem": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000842"
+  },
+  {
+    "id": "nebulosa-de-carina",
+    "nome": "Nebulosa de Carina",
+    "imagem": "nebulosa_de_carina",
+    "creditoImagem": "NASA ESA CSA STScI",
+    "numeroMessier": null,
+    "numeroNgc": 3372,
+    "tipo": "nebulosa de emissão",
+    "constelacao": "Carina",
+    "distancia": "cerca de 7.500 al",
+    "magnitudeAparente": 1.0,
+    "visivelAOlhoNu": true,
+    "descricao": "A Nebulosa de Carina é uma das maiores e mais brilhantes da Via Láctea, quatro vezes maior que a de Órion. Abriga Eta Carinae, uma das estrelas mais massivas conhecidas.",
+    "curiosidades": [
+      "Não está no catálogo Messier porque Charles Messier, na França, não conseguia vê-la: ela só é visível do hemisfério sul.",
+      "Uma das primeiras imagens do James Webb, os \"Penhascos Cósmicos\" (2022), mostra uma parte desse complexo.",
+      "É visível a olho nu do Brasil, como uma mancha brilhante na Via Láctea."
+    ],
+    "fonteImagem": "https://images.nasa.gov/details/carina_nebula"
+  },
+  {
+    "id": "nebulosa-cabeca-de-cavalo",
+    "nome": "Nebulosa Cabeça de Cavalo",
+    "imagem": "nebulosa_cabeca_de_cavalo",
+    "creditoImagem": "</b> NASA, ESA, and the Hubble Heritage Team (STScI/AURA)",
+    "numeroMessier": null,
+    "numeroNgc": null,
+    "tipo": "nebulosa escura",
+    "constelacao": "Órion",
+    "distancia": "cerca de 1.375 al",
+    "visivelAOlhoNu": false,
+    "descricao": "A Cabeça de Cavalo é uma nuvem escura e densa de poeira que se destaca contra o brilho vermelho do gás atrás dela, formando a silhueta de um cavalo.",
+    "curiosidades": [
+      "Ela não brilha: só a vemos porque bloqueia a luz da nebulosa IC 434, que está atrás.",
+      "Fica logo abaixo de Alnitak, uma das Três Marias.",
+      "Em infravermelho, o Hubble e o James Webb conseguem enxergar através da poeira e mostrar detalhes da sua borda."
+    ],
+    "fonteImagem": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001518"
+  },
+  {
+    "id": "nebulosa-do-caranguejo",
+    "nome": "Nebulosa do Caranguejo",
+    "imagem": "nebulosa_do_caranguejo",
+    "creditoImagem": "NASA/ESA/JPL/Arizona State Univ.",
+    "numeroMessier": 1,
+    "numeroNgc": 1952,
+    "tipo": "remanescente de supernova",
+    "constelacao": "Touro",
+    "distancia": "cerca de 6.500 al",
+    "tamanho": "cerca de 11 al",
+    "magnitudeAparente": 8.4,
+    "visivelAOlhoNu": false,
+    "descricao": "A Nebulosa do Caranguejo são os restos de uma estrela que explodiu como supernova. A explosão foi vista na Terra em 1054.",
+    "curiosidades": [
+      "Astrônomos chineses registraram a \"estrela convidada\" de 1054, visível até de dia por 23 dias.",
+      "No centro há um pulsar: uma estrela de nêutrons que gira cerca de 30 vezes por segundo.",
+      "Foi o primeiro objeto do catálogo de Charles Messier, que o listou para não confundi-lo com um cometa."
+    ],
+    "fonteImagem": "https://images.nasa.gov/details/PIA03606"
+  },
+  {
+    "id": "nebulosa-omega",
+    "nome": "Nebulosa Ômega",
+    "imagem": "nebulosa_omega",
+    "creditoImagem": "ESO",
+    "numeroMessier": 17,
+    "numeroNgc": 6618,
+    "tipo": "nebulosa de emissão",
+    "constelacao": "Sagitário",
+    "distancia": "cerca de 5.500 al",
+    "magnitudeAparente": 6.0,
+    "visivelAOlhoNu": true,
+    "observacaoVisibilidade": "Sim, em céu muito escuro",
+    "descricao": "A Nebulosa Ômega, também chamada de Nebulosa do Cisne, é uma das regiões de formação de estrelas mais brilhantes da Via Láctea.",
+    "curiosidades": [
+      "Recebe vários apelidos pela forma: Ômega, Cisne, Ferradura e Lagosta.",
+      "A massa de gás da nebulosa é cerca de 800 vezes a do Sol.",
+      "Fica na mesma região rica do céu que as nebulosas da Lagoa e Trífida."
+    ],
+    "fonteImagem": "https://www.eso.org/public/images/eso1201a/",
+    "licencaImagem": "CC BY 4.0",
+    "urlLicencaImagem": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "nebulosa-da-tarantula",
+    "nome": "Nebulosa da Tarântula",
+    "imagem": "nebulosa_da_tarantula",
+    "creditoImagem": "NASA/JPL-Caltech/Cornell University and University of Leiden",
+    "numeroMessier": null,
+    "numeroNgc": 2070,
+    "tipo": "nebulosa de emissão",
+    "constelacao": "Dourado (na Grande Nuvem de Magalhães)",
+    "distancia": "cerca de 160.000 al",
+    "magnitudeAparente": 8.0,
+    "visivelAOlhoNu": true,
+    "observacaoVisibilidade": "Sim, em céu escuro, dentro da Grande Nuvem de Magalhães",
+    "descricao": "A Nebulosa da Tarântula fica em outra galáxia, a Grande Nuvem de Magalhães. É a região de formação de estrelas mais ativa do Grupo Local de galáxias.",
+    "curiosidades": [
+      "Se estivesse tão perto quanto a Nebulosa de Órion, seria tão brilhante que faria sombras na Terra.",
+      "Abriga R136a1, uma das estrelas mais massivas já encontradas.",
+      "Perto dela explodiu a Supernova 1987A, a mais próxima vista desde a invenção do telescópio."
+    ],
+    "fonteImagem": "https://images.nasa.gov/details/PIA05062"
+  },
+  {
+    "id": "nebulosa-da-roseta",
+    "nome": "Nebulosa da Roseta",
+    "imagem": "nebulosa_da_roseta",
+    "creditoImagem": "NASA/JPL-Caltech/Univ. of Ariz.",
+    "numeroMessier": null,
+    "numeroNgc": 2237,
+    "tipo": "nebulosa de emissão",
+    "constelacao": "Unicórnio",
+    "distancia": "cerca de 5.200 al",
+    "visivelAOlhoNu": false,
+    "descricao": "A Nebulosa da Roseta tem forma de rosa ou de flor, com um buraco no centro aberto pelo vento de estrelas jovens.",
+    "curiosidades": [
+      "No centro fica o aglomerado NGC 2244, cujas estrelas quentes \"sopraram\" o gás e formaram o buraco.",
+      "É tão grande no céu que ocupa uma área cinco vezes maior que a da Lua cheia.",
+      "Por ter várias partes, recebeu vários números NGC: 2237, 2238, 2239 e 2246."
+    ],
+    "fonteImagem": "https://images.nasa.gov/details/PIA09268"
+  },
+  {
+    "id": "saco-de-carvao",
+    "nome": "Saco de Carvão",
+    "imagem": "saco_de_carvao",
+    "creditoImagem": "ESO/S. Brunier",
+    "numeroMessier": null,
+    "numeroNgc": null,
+    "tipo": "nebulosa escura",
+    "constelacao": "Cruzeiro do Sul",
+    "distancia": "cerca de 600 al",
+    "visivelAOlhoNu": true,
+    "descricao": "O Saco de Carvão é a nebulosa escura mais famosa do céu. A olho nu, parece um \"buraco\" escuro na Via Láctea, ao lado do Cruzeiro do Sul.",
+    "curiosidades": [
+      "Para os incas, o Saco de Carvão fazia parte das \"constelações escuras\", figuras de animais formadas pelas manchas escuras da Via Láctea.",
+      "Não é um vazio: é uma nuvem de poeira que esconde as estrelas que estão atrás.",
+      "É fácil de ver do Brasil em céu escuro, nas noites de outono e inverno."
+    ],
+    "fonteImagem": "https://www.eso.org/public/images/b06/",
+    "licencaImagem": "CC BY 4.0",
+    "urlLicencaImagem": "https://creativecommons.org/licenses/by/4.0/"
+  }
+]

@@ -1,0 +1,176 @@
+[
+  {
+    "id": "pleiades",
+    "nome": "Plêiades",
+    "imagem": "pleiades",
+    "creditoImagem": "NASA/JPL-Caltech",
+    "numeroMessier": 45,
+    "numeroNgc": null,
+    "tipo": "aglomerado aberto",
+    "constelacao": "Touro",
+    "distancia": "cerca de 444 al",
+    "magnitudeAparente": 1.6,
+    "visivelAOlhoNu": true,
+    "descricao": "As Plêiades são o aglomerado de estrelas mais famoso do céu. A olho nu, aparecem como um pequeno grupo de estrelas azuladas, que no Brasil também é chamado de \"Sete Estrelo\".",
+    "curiosidades": [
+      "O aglomerado tem mais de mil estrelas, mas a olho nu vemos de seis a sete.",
+      "As estrelas têm cerca de 100 milhões de anos, muito jovens perto do Sol, que tem 4,6 bilhões.",
+      "O logotipo da marca de carros Subaru representa as Plêiades (o nome japonês do aglomerado)."
+    ],
+    "fonteImagem": "https://images.nasa.gov/details/PIA09262"
+  },
+  {
+    "id": "hiades",
+    "nome": "Híades",
+    "imagem": "hiades",
+    "creditoImagem": "NOIRLab/NSF/AURA/Digitized Sky Survey 2",
+    "numeroMessier": null,
+    "numeroNgc": null,
+    "tipo": "aglomerado aberto",
+    "constelacao": "Touro",
+    "distancia": "cerca de 153 al",
+    "magnitudeAparente": 0.5,
+    "visivelAOlhoNu": true,
+    "descricao": "As Híades são o aglomerado aberto mais próximo do Sistema Solar. Suas estrelas formam um \"V\" que representa a cara do Touro.",
+    "curiosidades": [
+      "Aldebaran parece fazer parte das Híades, mas está a menos da metade da distância delas.",
+      "Têm cerca de 625 milhões de anos.",
+      "Por estarem tão perto, foram usadas para medir distâncias no Universo."
+    ],
+    "fonteImagem": "https://commons.wikimedia.org/wiki/File:The_Hyades_star_cluster_(noirlab2018e).jpg",
+    "licencaImagem": "CC BY 4.0",
+    "urlLicencaImagem": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+    "id": "caixa-de-joias",
+    "nome": "Caixa de Joias",
+    "imagem": "caixa_de_joias",
+    "creditoImagem": "ESO/Y. Beletsky",
+    "numeroMessier": null,
+    "numeroNgc": 4755,
+    "tipo": "aglomerado aberto",
+    "constelacao": "Cruzeiro do Sul",
+    "distancia": "cerca de 6.400 al",
+    "magnitudeAparente": 4.2,
+    "visivelAOlhoNu": true,
+    "observacaoVisibilidade": "Sim (parece uma estrela)",
+    "descricao": "A Caixa de Joias é um pequeno aglomerado ao lado de Mimosa, no Cruzeiro do Sul, com estrelas de cores bem diferentes, como joias.",
+    "curiosidades": [
+      "O nome foi dado pelo astrônomo John Herschel no século XIX.",
+      "Uma de suas estrelas é uma supergigante vermelha que contrasta com as estrelas azuis ao redor.",
+      "Suas estrelas são jovens, com cerca de 14 milhões de anos."
+    ],
+    "fonteImagem": "https://www.eso.org/public/images/eso0940a/",
+    "licencaImagem": "CC BY 4.0",
+    "urlLicencaImagem": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "presepio",
+    "nome": "Presépio",
+    "imagem": "presepio",
+    "creditoImagem": "KPNO/NOIRLab/NSF/AURA/Tom Bash and John Fox/Adam Block",
+    "numeroMessier": 44,
+    "numeroNgc": 2632,
+    "tipo": "aglomerado aberto",
+    "constelacao": "Câncer",
+    "distancia": "cerca de 577 al",
+    "magnitudeAparente": 3.7,
+    "visivelAOlhoNu": true,
+    "observacaoVisibilidade": "Sim, em céu escuro",
+    "descricao": "O Presépio, também chamado de Colmeia, é um dos aglomerados abertos mais próximos e brilhantes, no centro da constelação de Câncer.",
+    "curiosidades": [
+      "Galileu Galilei, em 1609, apontou seu telescópio para ele e contou cerca de 40 estrelas.",
+      "Antes do telescópio, era usado para prever o tempo: se não aparecia, era sinal de chuva.",
+      "Já foram encontrados planetas em algumas de suas estrelas."
+    ],
+    "fonteImagem": "https://commons.wikimedia.org/wiki/File:M44-_The_Beehive_Cluster_(noao-m44bash).jpg",
+    "licencaImagem": "CC BY 4.0",
+    "urlLicencaImagem": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+    "id": "omega-centauri",
+    "nome": "Ômega Centauri",
+    "imagem": "omega_centauri",
+    "creditoImagem": "NASA/JPL-Caltech/UCLA",
+    "numeroMessier": null,
+    "numeroNgc": 5139,
+    "tipo": "aglomerado globular",
+    "constelacao": "Centauro",
+    "distancia": "cerca de 17.000 al",
+    "magnitudeAparente": 3.9,
+    "visivelAOlhoNu": true,
+    "descricao": "Ômega Centauri é o maior e mais brilhante aglomerado globular da Via Láctea, com cerca de 10 milhões de estrelas.",
+    "curiosidades": [
+      "Por parecer uma estrela a olho nu, recebeu um nome de estrela (\"Ômega\") de Johann Bayer.",
+      "Muitos astrônomos acham que ele é o núcleo de uma pequena galáxia engolida pela Via Láctea.",
+      "Em 2024, o Hubble encontrou evidências de um buraco negro de massa intermediária no seu centro."
+    ],
+    "fonteImagem": "https://images.nasa.gov/details/PIA13125"
+  },
+  {
+    "id": "47-tucanae",
+    "nome": "47 Tucanae",
+    "imagem": "obj_47_tucanae",
+    "creditoImagem": "NASA, ESA, and the Hubble Heritage (STScI/AURA)-ESA/Hubble Collaboration; Acknowledgment: J. Mack (STScI) and G. Piotto (University of Padova, Italy)",
+    "numeroMessier": null,
+    "numeroNgc": 104,
+    "tipo": "aglomerado globular",
+    "constelacao": "Tucano",
+    "distancia": "cerca de 15.000 al",
+    "magnitudeAparente": 4.1,
+    "visivelAOlhoNu": true,
+    "descricao": "47 Tucanae é o segundo aglomerado globular mais brilhante do céu. Fica ao lado da Pequena Nuvem de Magalhães, mas pertence à Via Láctea.",
+    "curiosidades": [
+      "Tem centenas de milhares de estrelas, muitas com mais de 12 bilhões de anos.",
+      "Abriga dezenas de pulsares de milissegundos, estrelas de nêutrons que giram centenas de vezes por segundo.",
+      "Do Brasil, fica bem visível nas noites de primavera, no céu do sul."
+    ],
+    "fonteImagem": "https://esahubble.org/images/heic1510a/"
+  },
+  {
+    "id": "grande-aglomerado-de-hercules",
+    "nome": "Grande Aglomerado de Hércules",
+    "imagem": "grande_aglomerado_de_hercules",
+    "creditoImagem": "ESA/Hubble and NASA",
+    "numeroMessier": 13,
+    "numeroNgc": 6205,
+    "tipo": "aglomerado globular",
+    "constelacao": "Hércules",
+    "distancia": "cerca de 22.000 al",
+    "magnitudeAparente": 5.8,
+    "visivelAOlhoNu": true,
+    "observacaoVisibilidade": "Sim, em céu muito escuro",
+    "descricao": "M13 é o aglomerado globular mais famoso do céu do norte, com centenas de milhares de estrelas.",
+    "curiosidades": [
+      "Em 1974, o radiotelescópio de Arecibo enviou uma mensagem em direção a M13, que só vai chegar daqui a cerca de 25 mil anos.",
+      "Foi descoberto por Edmond Halley, o do cometa, em 1714.",
+      "No Brasil, aparece baixo no horizonte norte no inverno."
+    ],
+    "fonteImagem": "https://esahubble.org/images/potw1011a/",
+    "licencaImagem": "CC BY 4.0",
+    "urlLicencaImagem": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "aglomerado-m4",
+    "nome": "Aglomerado M4",
+    "imagem": "aglomerado_m4",
+    "creditoImagem": "ESA/Hubble & NASA",
+    "numeroMessier": 4,
+    "numeroNgc": 6121,
+    "tipo": "aglomerado globular",
+    "constelacao": "Escorpião",
+    "distancia": "cerca de 7.200 al",
+    "magnitudeAparente": 5.6,
+    "visivelAOlhoNu": false,
+    "observacaoVisibilidade": "Visível com binóculos, perto de Antares",
+    "descricao": "M4 é um dos aglomerados globulares mais próximos da Terra e fica pertinho de Antares no céu.",
+    "curiosidades": [
+      "O Hubble encontrou nele anãs brancas muito antigas, usadas para estimar a idade da Via Láctea.",
+      "Nele foi encontrado um planeta muito antigo, com cerca de 12,7 bilhões de anos.",
+      "Fica alto no céu do Brasil no inverno, junto com o Escorpião."
+    ],
+    "fonteImagem": "https://esahubble.org/images/potw1236a/",
+    "licencaImagem": "CC BY 4.0",
+    "urlLicencaImagem": "https://creativecommons.org/licenses/by/4.0/"
+  }
+]

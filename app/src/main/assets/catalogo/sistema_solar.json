@@ -1,0 +1,221 @@
+[
+  {
+    "id": "sol",
+    "nome": "Sol",
+    "descricao": "O Sol é a estrela no centro do Sistema Solar. É uma gigantesca esfera de gás quente, formada principalmente por hidrogênio e hélio, que produz luz e calor por meio de reações de fusão nuclear em seu núcleo. Sua gravidade mantém planetas, asteroides e cometas girando ao seu redor, e sua energia torna possível a vida na Terra.",
+    "temperatura": "Cerca de 5.500 °C na superfície e 15 milhões de °C no núcleo",
+    "tamanho": "1,39 milhão de km de diâmetro (109 vezes o da Terra)",
+    "distancia": "Cerca de 150 milhões de km",
+    "imagem": "sol",
+    "creditoImagem": "NASA/GSFC/SVS/SDO",
+    "curiosidades": [
+      "O Sol concentra 99,8% de toda a massa do Sistema Solar.",
+      "Caberiam cerca de 1,3 milhão de Terras dentro do Sol.",
+      "A luz do Sol leva cerca de 8 minutos e 20 segundos para chegar até a Terra.",
+      "A coroa, camada mais externa da atmosfera do Sol, passa de 1 milhão de °C: muito mais quente que a superfície.",
+      "O Sol tem cerca de 4,6 bilhões de anos e ainda deve brilhar por mais uns 5 bilhões de anos."
+    ],
+    "planetasAnoes": []
+  },
+  {
+    "id": "mercurio",
+    "nome": "Mercúrio",
+    "descricao": "Mercúrio é o planeta mais próximo do Sol e o menor do Sistema Solar. Sua superfície rochosa e cheia de crateras lembra a da Lua. Como quase não tem atmosfera para reter o calor, seus dias são escaldantes e suas noites, congelantes.",
+    "temperatura": "De -180 °C à noite até 430 °C durante o dia",
+    "tamanho": "4.879 km de diâmetro",
+    "distancia": "Entre 77 milhões e 222 milhões de km",
+    "imagem": "mercurio",
+    "creditoImagem": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
+    "curiosidades": [
+      "É o planeta mais rápido: completa uma volta ao redor do Sol em apenas 88 dias terrestres.",
+      "Do nascer ao próximo nascer do Sol, um dia em Mercúrio dura 176 dias terrestres.",
+      "É só um pouco maior que a nossa Lua e não tem nenhuma lua própria.",
+      "Mesmo sendo o mais próximo do Sol, não é o planeta mais quente: esse título é de Vênus.",
+      "Há gelo de água escondido em crateras dos polos, onde a luz do Sol nunca chega."
+    ],
+    "planetasAnoes": []
+  },
+  {
+    "id": "venus",
+    "nome": "Vênus",
+    "descricao": "Vênus é o segundo planeta a partir do Sol e o que chega mais perto da Terra. Tem quase o mesmo tamanho do nosso planeta, por isso é chamado de \"planeta irmão\", mas é coberto por nuvens espessas que aprisionam o calor e transformam sua superfície em um verdadeiro forno.",
+    "temperatura": "Cerca de 465 °C, quente o bastante para derreter chumbo",
+    "tamanho": "12.104 km de diâmetro",
+    "distancia": "Entre 38 milhões e 261 milhões de km",
+    "imagem": "venus",
+    "creditoImagem": "NASA/JPL-Caltech",
+    "curiosidades": [
+      "É o planeta mais quente do Sistema Solar, por causa do forte efeito estufa da sua atmosfera de gás carbônico.",
+      "Gira ao contrário da maioria dos planetas: lá, o Sol nasce no oeste e se põe no leste.",
+      "Um dia em Vênus (243 dias terrestres) é mais longo que o seu ano (225 dias terrestres).",
+      "A pressão na superfície é cerca de 90 vezes maior que a da Terra, como estar a quase 1 km de profundidade no oceano.",
+      "Depois da Lua, é o objeto natural mais brilhante do céu noturno e é conhecido como Estrela d'Alva."
+    ],
+    "planetasAnoes": []
+  },
+  {
+    "id": "terra",
+    "nome": "Terra",
+    "descricao": "A Terra é o terceiro planeta a partir do Sol e o nosso lar. É o único lugar conhecido no Universo com água líquida em abundância na superfície e com vida. Sua atmosfera nos protege da radiação do Sol e mantém a temperatura ideal para os seres vivos.",
+    "temperatura": "Média de cerca de 15 °C",
+    "tamanho": "12.742 km de diâmetro",
+    "distancia": null,
+    "imagem": "terra",
+    "creditoImagem": "NASA",
+    "curiosidades": [
+      "Um ano na Terra dura cerca de 365 dias e 6 horas: por isso, a cada 4 anos, existe um ano bissexto.",
+      "Cerca de 71% da sua superfície é coberta por água.",
+      "O ar que respiramos é formado principalmente por nitrogênio (78%) e oxigênio (21%).",
+      "É o planeta mais denso do Sistema Solar.",
+      "Seu campo magnético nos protege do vento solar e dá origem às auroras polares."
+    ],
+    "planetasAnoes": []
+  },
+  {
+    "id": "marte",
+    "nome": "Marte",
+    "descricao": "Marte é o quarto planeta a partir do Sol. É um mundo frio, desértico e empoeirado, com uma atmosfera muito fina. Há sinais de que no passado teve rios e lagos, por isso é um dos principais alvos na busca por vida fora da Terra.",
+    "temperatura": "Média de cerca de -65 °C (de -153 °C a 20 °C)",
+    "tamanho": "6.779 km de diâmetro (cerca de metade da Terra)",
+    "distancia": "Entre 55 milhões e 401 milhões de km",
+    "imagem": "marte",
+    "creditoImagem": "NASA/JPL/USGS",
+    "curiosidades": [
+      "É chamado de Planeta Vermelho por causa do óxido de ferro, a ferrugem, presente em suas rochas e poeira.",
+      "Lá fica o Monte Olimpo, o maior vulcão do Sistema Solar, com cerca de 22 km de altura: mais que o dobro do Monte Everest.",
+      "Tem duas pequenas luas, Fobos e Deimos.",
+      "Um dia em Marte dura 24 horas e 39 minutos, quase igual ao da Terra, mas um ano dura 687 dias terrestres.",
+      "Robôs da NASA, como os rovers Curiosity e Perseverance, exploram a sua superfície."
+    ],
+    "planetasAnoes": []
+  },
+  {
+    "id": "asteroides",
+    "nome": "Asteroides",
+    "descricao": "Asteroides são corpos rochosos ou metálicos, bem menores que os planetas, que também giram ao redor do Sol. A maioria fica no Cinturão de Asteroides, entre as órbitas de Marte e Júpiter. São restos da formação do Sistema Solar e têm formatos irregulares e tamanhos muito variados. A foto mostra Vesta, o maior asteroide, registrado pela sonda Dawn da NASA.",
+    "temperatura": "Cerca de -73 °C na superfície de um asteroide típico",
+    "tamanho": "De menos de 10 metros até 530 km de diâmetro (Vesta)",
+    "distancia": "Variável: o Cinturão de Asteroides fica a centenas de milhões de km, mas alguns asteroides passam perto da Terra",
+    "imagem": "asteroides",
+    "creditoImagem": "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA",
+    "curiosidades": [
+      "Já foram descobertos mais de 1 milhão de asteroides no Sistema Solar.",
+      "Somando todos os asteroides do Cinturão de Asteroides, a massa total é menor que a da nossa Lua.",
+      "Ceres, o maior objeto do Cinturão de Asteroides, é classificado como planeta anão.",
+      "Alguns asteroides têm luas! O asteroide Ida, por exemplo, tem uma pequena lua chamada Dáctilo.",
+      "Em 2022, a missão DART da NASA colidiu de propósito com o asteroide Dimorphos e conseguiu mudar a sua órbita."
+    ],
+    "planetasAnoes": []
+  },
+  {
+    "id": "jupiter",
+    "nome": "Júpiter",
+    "descricao": "Júpiter é o quinto planeta a partir do Sol e o maior de todos. É um gigante gasoso, formado principalmente por hidrogênio e hélio, sem uma superfície sólida. Sua massa é mais que o dobro da soma de todos os outros planetas juntos, e suas faixas coloridas são nuvens arrastadas por ventos fortíssimos.",
+    "temperatura": "Cerca de -110 °C nas camadas altas da atmosfera",
+    "tamanho": "139.820 km de diâmetro (11 vezes o da Terra)",
+    "distancia": "Entre 588 milhões e 968 milhões de km",
+    "imagem": "jupiter",
+    "creditoImagem": "NASA/JPL/University of Arizona",
+    "curiosidades": [
+      "É tão grande que caberiam mais de 1.300 Terras dentro dele.",
+      "A Grande Mancha Vermelha é uma tempestade maior que a Terra, observada há mais de 150 anos.",
+      "É o planeta que gira mais rápido: um dia em Júpiter dura menos de 10 horas.",
+      "Ganimedes, sua maior lua, é maior que o planeta Mercúrio.",
+      "Júpiter também tem anéis, mas eles são finos, escuros e difíceis de ver."
+    ],
+    "planetasAnoes": []
+  },
+  {
+    "id": "saturno",
+    "nome": "Saturno",
+    "descricao": "Saturno é o sexto planeta a partir do Sol e o segundo maior do Sistema Solar. Assim como Júpiter, é um gigante gasoso formado principalmente por hidrogênio e hélio. É famoso pelo seu impressionante sistema de anéis, o maior e mais brilhante entre todos os planetas.",
+    "temperatura": "Cerca de -140 °C",
+    "tamanho": "116.460 km de diâmetro (9 vezes o da Terra)",
+    "distancia": "Entre 1,2 bilhão e 1,7 bilhão de km",
+    "imagem": "saturno",
+    "creditoImagem": "NASA/JPL-Caltech/Space Science Institute",
+    "curiosidades": [
+      "Seus anéis são formados por bilhões de pedaços de gelo e rocha, que vão de grãos de poeira até blocos do tamanho de casas.",
+      "É o planeta menos denso: se existisse uma banheira gigante com água, Saturno flutuaria.",
+      "Tem mais de 270 luas conhecidas, o maior número entre todos os planetas.",
+      "Titã, sua maior lua, tem uma atmosfera espessa e lagos de metano líquido.",
+      "A sonda Cassini estudou Saturno de perto por 13 anos, de 2004 a 2017."
+    ],
+    "planetasAnoes": []
+  },
+  {
+    "id": "urano",
+    "nome": "Urano",
+    "descricao": "Urano é o sétimo planeta a partir do Sol. É um gigante de gelo, formado principalmente por água, metano e amônia em volta de um pequeno núcleo rochoso. Sua característica mais marcante é girar praticamente deitado, como uma bola rolando ao longo da sua órbita.",
+    "temperatura": "Cerca de -195 °C, podendo chegar a -224 °C",
+    "tamanho": "50.724 km de diâmetro (4 vezes o da Terra)",
+    "distancia": "Entre 2,6 bilhões e 3,2 bilhões de km",
+    "imagem": "urano",
+    "creditoImagem": "NASA/JPL-Caltech",
+    "curiosidades": [
+      "Seu eixo é inclinado cerca de 98 graus, provavelmente por causa de uma colisão gigante no passado.",
+      "Sua cor azul-esverdeada vem do gás metano, que absorve a luz vermelha do Sol.",
+      "Um ano em Urano dura 84 anos terrestres: cada polo passa 42 anos iluminado e 42 anos no escuro.",
+      "Foi o primeiro planeta descoberto com um telescópio, por William Herschel, em 1781.",
+      "Suas luas recebem nomes de personagens das obras de William Shakespeare e Alexander Pope, como Titânia, Oberon e Miranda."
+    ],
+    "planetasAnoes": []
+  },
+  {
+    "id": "netuno",
+    "nome": "Netuno",
+    "descricao": "Netuno é o oitavo e mais distante planeta do Sistema Solar. É um gigante de gelo escuro, frio e muito ventoso, com uma intensa cor azul causada pelo metano em sua atmosfera. Não pode ser visto a olho nu da Terra.",
+    "temperatura": "Cerca de -200 °C",
+    "tamanho": "49.244 km de diâmetro (quase 4 vezes o da Terra)",
+    "distancia": "Entre 4,3 bilhões e 4,7 bilhões de km",
+    "imagem": "netuno",
+    "creditoImagem": "NASA/JPL",
+    "curiosidades": [
+      "Tem os ventos mais fortes do Sistema Solar, que passam de 2.000 km/h.",
+      "Foi o primeiro planeta descoberto por cálculos matemáticos, antes de ser visto em um telescópio, em 1846.",
+      "Um ano em Netuno dura cerca de 165 anos terrestres: ele só completou sua primeira volta desde a descoberta em 2011.",
+      "Tritão, sua maior lua, gira no sentido contrário ao da rotação do planeta e tem gêiseres de nitrogênio.",
+      "A Voyager 2 é a única sonda que já visitou Netuno, em 1989."
+    ],
+    "planetasAnoes": []
+  },
+  {
+    "id": "planetas_anoes",
+    "nome": "Planetas Anões",
+    "descricao": "Planetas anões são corpos que giram ao redor do Sol e têm formato quase redondo, mas que não conseguiram \"limpar\" a vizinhança da sua órbita de outros objetos, por isso não são considerados planetas. A União Astronômica Internacional reconhece cinco planetas anões no Sistema Solar. O mais famoso é Plutão, que aparece na foto e foi considerado o nono planeta até 2006.",
+    "temperatura": "Plutão: entre -226 °C e -240 °C",
+    "tamanho": "Plutão: 2.377 km de diâmetro (menor que a nossa Lua)",
+    "distancia": "Plutão: entre 4,3 bilhões e 7,5 bilhões de km",
+    "imagem": "plutao",
+    "creditoImagem": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute",
+    "curiosidades": [
+      "Plutão foi descoberto em 1930 por Clyde Tombaugh e reclassificado como planeta anão em 2006.",
+      "Em 2015, a sonda New Horizons revelou em Plutão uma enorme região gelada em formato de coração, chamada Tombaugh Regio.",
+      "Caronte, a maior lua de Plutão, tem cerca de metade do tamanho dele.",
+      "Um ano em Plutão dura 248 anos terrestres.",
+      "Além dos cinco reconhecidos, há outros candidatos a planeta anão, como Gonggong, Quaoar, Sedna e Orcus."
+    ],
+    "planetasAnoes": [
+      {
+        "nome": "Plutão",
+        "descricao": "O mais famoso dos planetas anões. Fica no Cinturão de Kuiper, além de Netuno, e tem cinco luas conhecidas."
+      },
+      {
+        "nome": "Ceres",
+        "descricao": "O menor dos cinco e o único que fica no Cinturão de Asteroides, entre Marte e Júpiter. Tem cerca de 940 km de diâmetro."
+      },
+      {
+        "nome": "Éris",
+        "descricao": "Quase do mesmo tamanho de Plutão, mas com mais massa. Sua descoberta, em 2005, levou à criação da categoria de planeta anão."
+      },
+      {
+        "nome": "Haumea",
+        "descricao": "Gira tão rápido (um dia dura cerca de 4 horas) que ficou com formato alongado, parecido com um ovo. Tem anéis e duas luas."
+      },
+      {
+        "nome": "Makemake",
+        "descricao": "Um dos maiores objetos do Cinturão de Kuiper, com cerca de 1.430 km. Seu nome homenageia o deus criador do povo Rapa Nui, da Ilha de Páscoa."
+      }
+    ]
+  }
+]
