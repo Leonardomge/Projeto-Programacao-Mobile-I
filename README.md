@@ -24,7 +24,20 @@ Início
 
 A busca ignora acentos e maiúsculas. O detalhe mostra foto ou ilustração, crédito, descrição, dados opcionais, objetos notáveis e curiosidades com Anterior/Próxima. Navegação, busca, rolagem e curiosidade atual são preservadas na recriação da Activity.
 
-## Pré-requisitos
+## Executar em Windows, Mac ou Linux
+
+### Somente testar o aplicativo no emulador
+
+Use o mesmo `app-debug.apk` em todos os computadores. Com o Android Emulator aberto, arraste o APK para a tela do emulador e aguarde a instalação. O APK está em `app/build/outputs/apk/debug/app-debug.apk` após a compilação. Esse método é [documentado pelo Android](https://developer.android.com/studio/run/emulator-install-add-files).
+
+- O emulador precisa executar **Android 8.0 / API 26 ou superior**; não precisa ser Android 17 / API 37.
+- O APK inclui `arm64-v8a`, `armeabi-v7a`, `x86` e `x86_64`. Use no Device Manager uma imagem compatível com o processador do computador: ARM64 em Macs Apple Silicon e x86_64 em PCs/Macs Intel ou AMD.
+- Não exige Python, Node.js, servidor, banco de dados, chave de API, Google Play Services ou download das fotos. Os dados e imagens já estão dentro do APK.
+- A configuração do emulador e da virtualização pertence ao ambiente Android; o aplicativo não instala nem exige complemento próprio no computador.
+
+Para avaliar o código e recompilá-lo, use as instruções abaixo. Ter somente um emulador não fornece as ferramentas necessárias para compilar um projeto Android.
+
+## Pré-requisitos para compilar
 
 - Android Studio com suporte ao Android Gradle Plugin 9.3.
 - Android SDK Platform 37 e Build Tools, instalados em **Tools > SDK Manager**.
@@ -32,7 +45,7 @@ A busca ignora acentos e maiúsculas. O detalhe mostra foto ou ilustração, cr�
 - Emulador ou celular Android 8.0 / API 26 ou superior.
 - Internet na primeira sincronização para baixar Gradle e bibliotecas. O aplicativo instalado funciona offline.
 
-Não é necessário configurar API, credencial, Python ou banco de dados. O app não solicita permissão de internet.
+Não é necessário instalar Gradle, Kotlin, Compose ou plugins manualmente: o Gradle Wrapper e os arquivos de build resolvem as versões automaticamente na primeira sincronização. Use o JDK incluído no Android Studio; o projeto não baixa outro JDK nem depende de caminhos de um computador específico. O app não solicita permissão de internet.
 
 ## Compilar e executar
 
@@ -40,7 +53,7 @@ Não é necessário configurar API, credencial, Python ou banco de dados. O app 
 
 1. Abra esta pasta em **File > Open**.
 2. Aguarde o **Gradle Sync**. Instale o SDK 37 se solicitado.
-3. Em **Settings > Build, Execution, Deployment > Build Tools > Gradle**, selecione o JDK do Android Studio.
+3. Nas configurações do Android Studio, em **Build, Execution, Deployment > Build Tools > Gradle**, selecione o JDK incluído no Android Studio (JBR). No macOS, as configurações ficam no menu **Android Studio > Settings**.
 4. Inicie um emulador pelo **Device Manager**, ou conecte um celular com depuração USB autorizada.
 5. Selecione **app** e clique em **Run**.
 6. Abra **Catálogo do Universo**. A instalação substitui a parcial Sistema Solar porque o applicationId foi mantido.
@@ -58,14 +71,24 @@ $env:ANDROID_HOME = "$env:LOCALAPPDATA\Android\Sdk"
 & "$env:ANDROID_HOME\platform-tools\adb.exe" shell am start -n com.example.projetoprogramacaomobilei/.MainActivity
 ```
 
-macOS/Linux, com JDK e SDK configurados:
+macOS, usando o JDK e o SDK que acompanham a instalação padrão do Android Studio:
 
 ```bash
-./gradlew :app:installDebug
-adb shell am start -n com.example.projetoprogramacaomobilei/.MainActivity
+export JAVA_HOME="/Applications/Android Studio.app/Contents/jbr/Contents/Home"
+export ANDROID_HOME="$HOME/Library/Android/sdk"
+sh ./gradlew :app:installDebug
+"$ANDROID_HOME/platform-tools/adb" shell am start -n com.example.projetoprogramacaomobilei/.MainActivity
 ```
 
+No Linux, configure `JAVA_HOME` com o JDK do Android Studio e `ANDROID_HOME` com o SDK local (normalmente `$HOME/Android/Sdk`) e use os mesmos comandos `sh ./gradlew` e `adb`. Se o Android Studio estiver em outro local, adapte somente os caminhos do ambiente, não os arquivos do projeto.
+
+Use `sh ./gradlew` no macOS/Linux para funcionar também quando um ZIP ou checkout não preservar a permissão de execução. O `.gitattributes` mantém esse script com quebras de linha Unix. Não copie `local.properties`, `.idea`, `.gradle` ou pastas de build de um computador para outro; abra a pasta de fontes e deixe o Android Studio configurar o SDK local.
+
 Para gerar somente o APK: `:app:assembleDebug`. Saída: `app/build/outputs/apk/debug/app-debug.apk`.
+
+### Verificar uma cópia limpa dos fontes
+
+No Windows, com JDK e SDK configurados: `powershell -ExecutionPolicy Bypass -File tools/Validar-CopiaLimpa.ps1`. No macOS/Linux: `sh tools/Validar-CopiaLimpa.sh`. Os scripts criam uma cópia em `build/` e compilam, executam testes unitários e lint sem reutilizar o build ou o cache de configuração do projeto. Dependências já baixadas no cache global podem ser reutilizadas. Para incluir testes e instalação no emulador aberto, acrescente `-TestarNoDispositivo` no Windows ou `--dispositivo` no macOS/Linux. Não é necessário instalar PowerShell no Mac nem usar esses scripts para abrir o projeto no Android Studio.
 
 ### Problemas comuns
 

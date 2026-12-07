@@ -1,0 +1,4 @@
+# Mantém os launchers utilizáveis ao copiar ou clonar entre Windows e Unix.
+gradlew text eol=lf
+*.sh text eol=lf
+gradlew.bat text eol=crlf

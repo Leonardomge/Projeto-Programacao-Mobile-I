@@ -3,7 +3,7 @@ $ErrorActionPreference = 'Stop'
 $projectRoot = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..'))
 $destination = Join-Path $projectRoot ('build/validacao-limpa-' + [guid]::NewGuid().ToString('N').Substring(0,8))
 New-Item -ItemType Directory -Path $destination | Out-Null
-foreach ($name in @('gradle','docs','tools','gradlew','gradlew.bat','build.gradle.kts','settings.gradle.kts','gradle.properties','README.md','.gitignore')) {
+foreach ($name in @('gradle','docs','tools','gradlew','gradlew.bat','build.gradle.kts','settings.gradle.kts','gradle.properties','README.md','.gitignore','.gitattributes')) {
     Copy-Item -LiteralPath (Join-Path $projectRoot $name) -Destination $destination -Recurse
 }
 New-Item -ItemType Directory -Path (Join-Path $destination 'app') | Out-Null
