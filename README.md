@@ -39,20 +39,37 @@ Para avaliar o código e recompilá-lo, use as instruções abaixo. Ter somente 
 
 ## Pré-requisitos para compilar
 
-- Android Studio com suporte ao Android Gradle Plugin 9.3.
-- Android SDK Platform 37 e Build Tools, instalados em **Tools > SDK Manager**.
-- JDK 17 ou superior compatível com Gradle 9.5; prefira o JetBrains Runtime do Android Studio. A validação local usou JBR 25.0.2.
+- **Android Studio Quail 3 | 2026.1.3**, versão instalada no ambiente conferido. O projeto usa **Android Gradle Plugin (AGP) 9.3.1**, que é um plugin de compilação, não a versão do Android Studio. Quail 2 | 2026.1.2 também consta como compatível com AGP 9.3 na [tabela oficial](https://developer.android.com/build/releases/about-agp#android_gradle_plugin_and_android_studio_compatibility).
+- **Android SDK Platform 37.0 (Android 17 / API 37)** e **SDK Build Tools 36.0.0**, disponíveis em **Tools > SDK Manager**. A versão dos Build Tools é diferente da versão da plataforma Android.
+- **Gradle 9.5.0**, fornecido pelo Wrapper do projeto; não exige instalação global.
+- **JDK/JBR 25.0.2**, incluído no Android Studio deste ambiente e confirmado pelo Gradle. Use esse ambiente para reproduzir a verificação. O mínimo documentado do AGP 9.3 é JDK 17, mas há um problema conhecido de lint com JDK 17 corrigido apenas no AGP 9.3.2; este projeto usa 9.3.1. Por isso, “JDK 17 ou superior” não descreve suficientemente o ambiente validado. Veja as [notas oficiais do AGP 9.3](https://developer.android.com/build/releases/agp-9-3-0-release-notes).
 - Emulador ou celular Android 8.0 / API 26 ou superior.
 - Internet na primeira sincronização para baixar Gradle e bibliotecas. O aplicativo instalado funciona offline.
 
 Não é necessário instalar Gradle, Kotlin, Compose ou plugins manualmente: o Gradle Wrapper e os arquivos de build resolvem as versões automaticamente na primeira sincronização. Use o JDK incluído no Android Studio; o projeto não baixa outro JDK nem depende de caminhos de um computador específico. O app não solicita permissão de internet.
+
+**Java 11 é a compatibilidade de código/bytecode configurada no módulo `app`, não o JDK usado para executar o Gradle.** Da mesma forma, API 26 é o mínimo para executar o aplicativo; API 37 é a plataforma usada para compilá-lo e o alvo declarado.
+
+Versões conferidas em **09/12/2026** nos arquivos do projeto e na resolução do Gradle:
+
+| Componente | Valor confirmado | Origem |
+|---|---|---|
+| Android Studio local | Quail 3 / 2026.1.3; build `AI-261.26222.65.2613.16025427` | `product-info.json` da instalação local; não é fixado pelo projeto |
+| AGP | 9.3.1 | [Catálogo de versões](gradle/libs.versions.toml) e `buildEnvironment` |
+| Gradle | 9.5.0 | [Gradle Wrapper](gradle/wrapper/gradle-wrapper.properties) e `--version` |
+| JVM do Gradle local | JetBrains Runtime 25.0.2 | `--version`; não é fixada pelo projeto |
+| SDK de compilação / alvo | 37 / 37 | [Configuração do app](app/build.gradle.kts); plataforma local `android-37.0`, revisão 2 |
+| SDK Build Tools | 36.0.0 | Valor padrão efetivo do AGP; sem `buildToolsVersion` explícito no projeto |
+| Android mínimo | API 26 / Android 8.0 | `minSdk` em `app/build.gradle.kts` |
+| Compatibilidade Java | 11 | `sourceCompatibility` e `targetCompatibility` em `app/build.gradle.kts` |
+| Versão do aplicativo | `versionName = "1.0"`, `versionCode = 1` | `defaultConfig` em `app/build.gradle.kts` |
 
 ## Compilar e executar
 
 ### Android Studio
 
 1. Abra esta pasta em **File > Open**.
-2. Aguarde o **Gradle Sync**. Instale o SDK 37 se solicitado.
+2. Aguarde o **Gradle Sync**. Instale a plataforma SDK 37.0 e os Build Tools 36.0.0 se solicitados.
 3. Nas configurações do Android Studio, em **Build, Execution, Deployment > Build Tools > Gradle**, selecione o JDK incluído no Android Studio (JBR). No macOS, as configurações ficam no menu **Android Studio > Settings**.
 4. Inicie um emulador pelo **Device Manager**, ou conecte um celular com depuração USB autorizada.
 5. Selecione **app** e clique em **Run**.
@@ -95,7 +112,7 @@ No Windows, com JDK e SDK configurados: `powershell -ExecutionPolicy Bypass -Fil
 | Mensagem ou sintoma | Solução |
 |---|---|
 | Android Studio não suporta a versão do AGP | Atualize em **Help > Check for Updates**. |
-| SDK 37 ausente / `Failed to find target` | Instale Android 37 em **Tools > SDK Manager > SDK Platforms**. |
+| SDK 37 ausente / `Failed to find target` | Instale Android 17, API 37.0, em **Tools > SDK Manager > SDK Platforms**. Em **SDK Tools > Show Package Details**, confira os Build Tools 36.0.0. |
 | `SDK location not found` | Abra pelo Android Studio para criar `local.properties`, ou defina `ANDROID_HOME`. |
 | `INSTALL_FAILED_OLDER_SDK` | Use Android 8.0 ou superior. |
 | Erro de JDK / `Unsupported class file major version` | Selecione o JDK do Android Studio nas configurações do Gradle e confira `JAVA_HOME`. |
@@ -105,12 +122,16 @@ No Windows, com JDK e SDK configurados: `powershell -ExecutionPolicy Bypass -Fil
 
 ## Bibliotecas utilizadas
 
-| Biblioteca / ferramenta | Versão definida | Uso |
+As versões declaradas vêm de [gradle/libs.versions.toml](gradle/libs.versions.toml). Os valores efetivos abaixo foram conferidos nas configurações `debugRuntimeClasspath`, `debugUnitTestRuntimeClasspath` e `debugAndroidTestRuntimeClasspath`; dependências transitivas podem ter versões diferentes entre aplicativo e testes.
+
+| Biblioteca / ferramenta | Versão confirmada | Uso |
 |---|---|---|
 | AGP / Gradle Wrapper | 9.3.1 / 9.5.0 | Base exigida pela especificação. |
-| Kotlin embutido / plugins Compose e Serialization | 2.2.10 | Mesma versão do Kotlin declarado pelo AGP 9.3.1. Sem plugin kotlin-android adicional. |
+| Kotlin do app / plugins Compose e Serialization | 2.2.10 | Kotlin Gradle Plugin e stdlib do app resolvidos nessa versão. O suporte Kotlin é integrado ao AGP; não há plugin kotlin-android adicional. |
 | Compose BOM | 2026.02.01 | Alinha UI, Foundation, tooling e testes Compose. |
-| Material 3 / Icons Core | BOM | Tema, botões, cards, campos, barra superior e ícones. |
+| Compose UI / Runtime / Foundation / Animation / tooling | 1.10.4 | Versões efetivas resolvidas com o BOM. |
+| Material 3 | 1.4.0 | Tema, botões, cards, campos e barra superior. |
+| Material Icons Core | 1.7.8 | Ícones; versão efetiva resolvida com o BOM. |
 | Activity Compose | 1.13.0 | ComponentActivity, setContent e edge-to-edge. |
 | Lifecycle ViewModel Compose / Runtime Compose | 2.10.0 | ViewModels e StateFlow consciente do ciclo de vida. |
 | Navigation 3 Runtime / UI | 1.0.0 | NavDisplay, rotas e pilha restaurável. |
@@ -118,11 +139,23 @@ No Windows, com JDK e SDK configurados: `powershell -ExecutionPolicy Bypass -Fil
 | kotlinx.serialization-json | 1.9.0 | Desserialização dos catálogos e serialização das rotas. |
 | Core KTX | 1.19.1 | Suporte Android/Kotlin. |
 | JUnit / kotlinx-coroutines-test | 4.13.2 / 1.10.2 | Dados, erros, cache, estados e concorrência com tempo virtual. |
-| AndroidX Test JUnit / Espresso / Compose UI Test | 1.3.0 / 3.7.0 / BOM | Navegação e interface no emulador. |
+| kotlinx-coroutines-core / android no app | 1.9.0 | Dependências transitivas do aplicativo. Nos testes unitários, são resolvidas para 1.10.2 por causa de coroutines-test. |
+| AndroidX Test JUnit / Espresso / Compose UI Test | 1.3.0 / 3.7.0 / 1.10.4 | Navegação e interface no emulador. |
+| AndroidX Test Runner / Core / Monitor | 1.7.0 / 1.7.0 / 1.8.0 | Dependências transitivas dos testes instrumentados. |
 
 `minSdk = 26`, `compileSdk = 37`, `targetSdk = 37`, compatibilidade Java 11. Não há `gradle-daemon-jvm.properties`; `.idea` e configurações locais estão ignoradas pelo Git.
 
-Foram consultadas as versões atuais de [Compose](https://developer.android.com/develop/ui/compose/bom/bom-mapping), [Navigation 3](https://developer.android.com/jetpack/androidx/releases/navigation3) e [Lifecycle](https://developer.android.com/jetpack/androidx/releases/lifecycle). A entrega fixa versões estáveis compatíveis e testadas com Kotlin 2.2.10, sem atualizar o AGP. O Lint recomenda versões mais recentes; esses avisos de dependências não foram escondidos por baseline.
+O BOM **2026.02.01** é uma tabela de alinhamento de dependências, não uma versão única de todas as bibliotecas Compose. Também não se deve confundir o **Kotlin 2.3.20 interno do Gradle 9.5.0**, mostrado por `gradlew --version`, com o **Kotlin 2.2.10 usado pelo app e pelos plugins Compose/Serialization**. As versões acima descrevem este projeto, sem afirmar que são as versões mais recentes disponíveis.
+
+Para conferir novamente, execute na raiz (no macOS/Linux, substitua `.\gradlew.bat` por `sh ./gradlew`):
+
+```powershell
+.\gradlew.bat --version
+.\gradlew.bat buildEnvironment --console=plain
+.\gradlew.bat :app:dependencies --configuration debugRuntimeClasspath --console=plain
+.\gradlew.bat :app:dependencies --configuration debugUnitTestRuntimeClasspath --console=plain
+.\gradlew.bat :app:dependencies --configuration debugAndroidTestRuntimeClasspath --console=plain
+```
 
 ## Arquitetura e decisões técnicas
 
